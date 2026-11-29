@@ -334,7 +334,6 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /procedures/triggers/{id}` — Get a procedure trigger
 - `PUT /procedures/triggers/{id}` — Replace a procedure trigger’s spec
 - `DELETE /procedures/triggers/{id}` — Delete a procedure trigger
-- `GET /procedures/triggers/{id}/spec` — Get a procedure trigger’s spec
 - `POST /procedures/triggers/{id}/enable` — Enable a procedure trigger
 - `POST /procedures/triggers/{id}/disable` — Disable a procedure trigger
 - `POST /procedures/triggers/{id}/run-now` — Run a procedure trigger now
