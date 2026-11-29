@@ -32,6 +32,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - [OSHA](#osha)
 - [Procedure runs](#procedure-runs)
 - [Procedure tasks](#procedure-tasks)
+- [Procedure triggers](#procedure-triggers)
 - [Procedures](#procedures)
 - [Product timelines](#product-timelines)
 - [Product types](#product-types)
@@ -325,6 +326,18 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /procedures/tasks` — List procedure tasks
 - `GET /procedures/tasks/{taskId}` — Get a procedure task
 - `POST /procedures/tasks/{taskId}/submissions` — Answer a procedure task
+
+## Procedure triggers
+
+- `POST /procedures/triggers` — Create a procedure trigger
+- `GET /procedures/triggers` — List procedure triggers
+- `GET /procedures/triggers/{id}` — Get a procedure trigger
+- `PUT /procedures/triggers/{id}` — Replace a procedure trigger’s spec
+- `DELETE /procedures/triggers/{id}` — Delete a procedure trigger
+- `GET /procedures/triggers/{id}/spec` — Get a procedure trigger’s spec
+- `POST /procedures/triggers/{id}/enable` — Enable a procedure trigger
+- `POST /procedures/triggers/{id}/disable` — Disable a procedure trigger
+- `POST /procedures/triggers/{id}/run-now` — Run a procedure trigger now
 
 ## Procedures
 
