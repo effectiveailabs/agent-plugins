@@ -71,6 +71,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /apps/deployments` — List an app’s deployments
 - `POST /apps/apps/{appId}/live` — Set the live deployment
 - `GET /apps/deployments/{deploymentId}` — Get a deployment
+- `POST /apps/branch-publications` — Merge and publish an app branch
 - `POST /apps/release-uploads` — Upload a release bundle
 - `GET /apps/secrets` — List app secrets
 - `PUT /apps/secrets/{name}` — Set an app secret
