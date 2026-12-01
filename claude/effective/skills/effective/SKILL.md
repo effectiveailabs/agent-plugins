@@ -46,6 +46,17 @@ When you already know the capability, pick it from
 
 Keep API keys and private device codes out of conversations and logs. Never ask the user to paste a key.
 
+## Inbound email
+
+- Use `POST /email/addresses` to connect an agent, Project, procedure, or underwriting program to
+  a dedicated inbox. Use `POST /email/inboxes` only when an administrator wants an inbox before
+  choosing its workflow. Provisioning costs 4 credits at activation and on each monthly anniversary.
+- To recover an interrupted create, reuse the same inbox name or the same workflow and inbox
+  selection. On `409` with `Max limit reached, contact support`, use an existing unconnected
+  inbox if the workflow owner approves it, or direct the user to Effective support.
+- List and read inbox mail using `/email/inboxes` with workspace-admin access. For the difference
+  between reading mail and authorizing a workflow, see [Receive email at an address](https://docs.effectiveai.app/guides/email-addresses).
+
 ## Files
 
 Every stored file is an artifact. A `fileId` in any result is the same ID as

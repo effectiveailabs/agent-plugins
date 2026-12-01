@@ -120,12 +120,18 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 
 ## Email addresses
 
+- `POST /email/inboxes` — Create a dedicated email inbox
+- `GET /email/inboxes` — List email inboxes
+- `GET /email/inboxes/{inboxId}` — Read an email inbox
+- `DELETE /email/inboxes/{inboxId}` — Close an email inbox
+- `GET /email/inboxes/{inboxId}/messages` — List mail in an inbox
+- `GET /email/inboxes/{inboxId}/messages/{messageId}` — Read a message in an inbox
+- `GET /email/inboxes/{inboxId}/messages/{messageId}/attachments/{attachmentId}` — Download an email attachment
 - `GET /email/addresses` — List email addresses
 - `POST /email/addresses` — Create an email address
 - `GET /email/addresses/{addressId}` — Get an email address
 - `PATCH /email/addresses/{addressId}` — Update an email address
 - `DELETE /email/addresses/{addressId}` — Delete an email address
-- `POST /email/addresses/{addressId}/rotate` — Give an email address a new token
 - `GET /email/addresses/{addressId}/emails` — List an address’s email
 - `GET /email/addresses/{addressId}/held-emails` — List an address’s held email
 - `GET /email/addresses/{addressId}/held-emails/{heldEmailId}` — Read a held email
