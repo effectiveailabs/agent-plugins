@@ -5,6 +5,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 ## Contents
 
 - [Access](#access)
+- [Agents](#agents)
 - [Answers](#answers)
 - [Apps](#apps)
 - [Artifacts](#artifacts)
@@ -56,6 +57,14 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /access/{resource}` — Read a resource access list
 - `PUT /access/{resource}` — Replace a resource access list
 - `PATCH /access/{resource}` — Change selected resource access
+
+## Agents
+
+- `GET /agents/models` — List agent models
+- `GET /agents` — List available agents
+- `POST /agents` — Create an agent
+- `GET /agents/{id}` — Get a saved agent
+- `POST /agents/{id}/versions` — Save an agent version
 
 ## Answers
 
@@ -421,6 +430,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `POST /sessions/{id}/messages` — Send a message to a session
 - `GET /sessions/{id}/messages` — List the conversation
 - `GET /sessions/{id}/messages/{messageId}` — Read a sent message and its reply
+- `POST /sessions/{id}/messages/{messageId}/cancel` — Cancel a session message
 - `GET /sessions/{id}/files` — List files the agent produced
 
 ## Skills
