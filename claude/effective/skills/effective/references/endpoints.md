@@ -409,6 +409,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `POST /insurance/rater-rebuilds/{id}/decisions/{decisionId}/sign` — Sign a decision of a rater rebuild
 - `POST /insurance/rater-rebuilds/{id}/stop` — Stop a rater rebuild
 - `POST /insurance/rater-rebuilds/{id}/versions` — Ask for a new version of a rater rebuild
+- `GET /insurance/rebuild-guidelines` — List rebuild guidelines
 
 ## Regulatory documents
 
