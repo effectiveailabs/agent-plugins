@@ -404,6 +404,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /insurance/rater-rebuilds` — List rater rebuilds
 - `PATCH /insurance/rater-rebuilds/{id}` — Set a rater rebuild’s inputs and roles
 - `GET /insurance/rater-rebuilds/{id}` — Get a rater rebuild
+- `POST /insurance/rater-rebuilds/{id}/build` — Build a rater rebuild
 - `GET /insurance/rater-rebuilds/{id}/versions/{name}` — Get one version of a rater rebuild
 - `POST /insurance/rater-rebuilds/{id}/stop` — Stop a rater rebuild
 
