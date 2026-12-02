@@ -39,6 +39,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - [Product types](#product-types)
 - [Products](#products)
 - [Projects](#projects)
+- [Rater rebuilds](#rater-rebuilds)
 - [Regulatory documents](#regulatory-documents)
 - [SERFF Imports](#serff-imports)
 - [SERFF Insurance Types](#serff-insurance-types)
@@ -396,6 +397,14 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 
 - `GET /projects` — List projects
 - `GET /projects/{projectId}` — Get a project
+
+## Rater rebuilds
+
+- `POST /insurance/rater-rebuilds` — Create a draft rater rebuild
+- `GET /insurance/rater-rebuilds` — List rater rebuilds
+- `PATCH /insurance/rater-rebuilds/{id}` — Set a rater rebuild’s inputs and roles
+- `GET /insurance/rater-rebuilds/{id}` — Get a rater rebuild
+- `POST /insurance/rater-rebuilds/{id}/stop` — Stop a rater rebuild
 
 ## Regulatory documents
 
