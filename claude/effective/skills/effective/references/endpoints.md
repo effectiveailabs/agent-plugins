@@ -445,6 +445,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /sessions/{id}/messages` — List the conversation
 - `GET /sessions/{id}/messages/{messageId}` — Read a sent message and its reply
 - `POST /sessions/{id}/messages/{messageId}/cancel` — Cancel a session message
+- `POST /sessions/{id}/messages/{messageId}/user-input` — Answer the agent’s questions
 - `GET /sessions/{id}/files` — List files the agent produced
 
 ## Skills
