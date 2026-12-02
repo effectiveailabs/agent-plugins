@@ -450,6 +450,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `DELETE /skills/{skillId}` — Delete a published team or project skill
 - `GET /skills/{skillId}` — Get skill metadata and file manifest
 - `GET /skills` — List available skills
+- `GET /skills/{skillId}/file` — Read one file of a skill
 - `GET /skills/{skillId}/bundle` — Download a skill for local agents
 
 ## Underwriting submissions
