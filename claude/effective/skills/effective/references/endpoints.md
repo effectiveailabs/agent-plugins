@@ -461,11 +461,13 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 ## Underwriting submissions
 
 - `POST /insurance/underwriting/submissions` — Create an underwriting submission
+- `GET /insurance/underwriting/submissions` — List underwriting submissions
 - `GET /insurance/underwriting/submissions/{submissionId}` — Get an underwriting submission
 - `POST /insurance/underwriting/submissions/{submissionId}/uploads` — Upload a file to an underwriting submission
 - `POST /insurance/underwriting/submissions/{submissionId}/uploads/complete` — Confirm a file upload to an underwriting submission
 - `POST /insurance/underwriting/submissions/{submissionId}/messages` — Add a message to an underwriting submission
 - `GET /insurance/underwriting/submissions/{submissionId}/documents` — List an underwriting submission’s documents
+- `POST /insurance/underwriting/submissions/{submissionId}/documents` — Add files to an underwriting submission
 - `POST /insurance/underwriting/submissions/{submissionId}/extractions` — Start an extraction of an underwriting submission’s documents
 - `GET /insurance/underwriting/submissions/{submissionId}/extractions/{extractionId}` — Get an extraction of an underwriting submission
 - `GET /insurance/underwriting/submissions/{submissionId}/extractions/{extractionId}/contract` — Get the contract an extraction was checked against
@@ -474,6 +476,10 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `POST /insurance/underwriting/submissions/{submissionId}/extractions/{extractionId}/dismiss` — Dismiss proposals of an underwriting submission’s extraction
 - `POST /insurance/underwriting/submissions/{submissionId}/extractions/{extractionId}/reopen` — Reopen proposals of an underwriting submission’s extraction
 - `POST /insurance/underwriting/submissions/{submissionId}/values` — Set the underwriter’s values on an underwriting submission
+- `POST /insurance/underwriting/submissions/{submissionId}/quotes` — Quote an underwriting submission
+- `POST /insurance/underwriting/submissions/{submissionId}/bind` — Bind a quote of an underwriting submission
+- `POST /insurance/underwriting/submissions/{submissionId}/decline` — Decline an underwriting submission
+- `GET /insurance/underwriting/programs/{programId}/readiness` — Check an underwriting program is ready for the API
 - `GET /insurance/underwriting/submissions/{submissionId}/correspondence` — List a submission’s email correspondence
 - `GET /insurance/underwriting/submissions/{submissionId}/correspondence/{emailId}` — Read an email on a submission
 - `POST /insurance/underwriting/submissions/{submissionId}/correspondence/replies` — Send a reply on a submission’s email thread
