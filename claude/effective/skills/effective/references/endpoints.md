@@ -65,7 +65,9 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /agents` — List available agents
 - `POST /agents` — Create an agent
 - `GET /agents/{id}` — Get a saved agent
+- `DELETE /agents/{id}` — Delete a saved agent
 - `POST /agents/{id}/versions` — Save an agent version
+- `GET /agents/{id}/versions` — List an agent’s versions
 
 ## Answers
 
