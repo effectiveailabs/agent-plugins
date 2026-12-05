@@ -487,6 +487,8 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `POST /insurance/underwriting/submissions/{submissionId}/quotes` — Quote an underwriting submission
 - `POST /insurance/underwriting/submissions/{submissionId}/bind` — Bind a quote of an underwriting submission
 - `POST /insurance/underwriting/submissions/{submissionId}/decline` — Decline an underwriting submission
+- `POST /insurance/underwriting/submissions/{submissionId}/withdraw` — Withdraw an underwriting submission
+- `POST /insurance/underwriting/submissions/{submissionId}/signoffs` — Sign off a rule of an underwriting submission
 - `GET /insurance/underwriting/programs/{programId}/readiness` — Check an underwriting program is ready for the API
 - `GET /insurance/underwriting/submissions/{submissionId}/correspondence` — List a submission’s email correspondence
 - `GET /insurance/underwriting/submissions/{submissionId}/correspondence/{emailId}` — Read an email on a submission
