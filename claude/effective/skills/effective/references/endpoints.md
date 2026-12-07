@@ -500,6 +500,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `POST /insurance/underwriting/submissions/{submissionId}/extractions/{extractionId}/reopen` — Reopen proposals of an underwriting submission’s extraction
 - `POST /insurance/underwriting/submissions/{submissionId}/values` — Set the underwriter’s values on an underwriting submission
 - `POST /insurance/underwriting/submissions/{submissionId}/quotes` — Quote an underwriting submission
+- `POST /insurance/underwriting/submissions/{submissionId}/quotes/{name}/document` — Generate a quote’s document
 - `POST /insurance/underwriting/submissions/{submissionId}/bind` — Bind a quote of an underwriting submission
 - `POST /insurance/underwriting/submissions/{submissionId}/decline` — Decline an underwriting submission
 - `POST /insurance/underwriting/submissions/{submissionId}/withdraw` — Withdraw an underwriting submission
