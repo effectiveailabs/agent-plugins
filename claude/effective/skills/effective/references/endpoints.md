@@ -47,6 +47,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - [Sessions](#sessions)
 - [Skills](#skills)
 - [Underwriting submissions](#underwriting-submissions)
+- [Underwriting test cases](#underwriting-test-cases)
 - [Users](#users)
 - [Vault](#vault)
 - [Views](#views)
@@ -512,6 +513,13 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `POST /insurance/underwriting/submissions/{submissionId}/correspondence/drafts` — Draft a reply on a submission’s email thread
 - `PATCH /insurance/underwriting/submissions/{submissionId}/correspondence/drafts/{emailId}` — Change a reply draft’s text
 - `POST /insurance/underwriting/submissions/{submissionId}/correspondence/drafts/{emailId}/send` — Send a reply draft
+
+## Underwriting test cases
+
+- `GET /insurance/underwriting/programs/{programId}/test-cases` — List a program’s test cases
+- `POST /insurance/underwriting/programs/{programId}/test-cases` — Keep a submission’s answers as a test case
+- `DELETE /insurance/underwriting/programs/{programId}/test-cases/{caseId}` — Remove a test case
+- `POST /insurance/underwriting/programs/{programId}/test-cases/runs` — Decide every test case again
 
 ## Users
 
