@@ -495,9 +495,6 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /insurance/underwriting/submissions/{submissionId}/extractions/{extractionId}/run` — Get the run behind an extraction
 - `GET /insurance/underwriting/submissions/{submissionId}/metrics` — Get what a program’s admin pane measures of a submission
 - `POST /insurance/underwriting/submissions/{submissionId}/resend` — Resend an underwriting submission as new
-- `POST /insurance/underwriting/submissions/{submissionId}/extractions/{extractionId}/accept` — Accept proposals of an underwriting submission’s extraction
-- `POST /insurance/underwriting/submissions/{submissionId}/extractions/{extractionId}/dismiss` — Dismiss proposals of an underwriting submission’s extraction
-- `POST /insurance/underwriting/submissions/{submissionId}/extractions/{extractionId}/reopen` — Reopen proposals of an underwriting submission’s extraction
 - `POST /insurance/underwriting/submissions/{submissionId}/values` — Set the underwriter’s values on an underwriting submission
 - `POST /insurance/underwriting/submissions/{submissionId}/quotes` — Quote an underwriting submission
 - `POST /insurance/underwriting/submissions/{submissionId}/quotes/{name}/document` — Generate a quote’s document
