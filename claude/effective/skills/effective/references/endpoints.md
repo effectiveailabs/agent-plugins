@@ -519,7 +519,11 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /insurance/underwriting/programs/{programId}/test-cases` — List a program’s test cases
 - `POST /insurance/underwriting/programs/{programId}/test-cases` — Keep a submission’s answers as a test case
 - `DELETE /insurance/underwriting/programs/{programId}/test-cases/{caseId}` — Remove a test case
-- `POST /insurance/underwriting/programs/{programId}/test-cases/runs` — Decide every test case again
+- `POST /insurance/underwriting/programs/{programId}/test-cases/runs` — Start a run of a program’s test cases
+- `GET /insurance/underwriting/programs/{programId}/test-cases/runs` — List a program’s runs
+- `GET /insurance/underwriting/programs/{programId}/test-cases/runs/{runId}` — Read a run and its results
+- `POST /insurance/underwriting/programs/{programId}/test-cases/runs/{runId}/cancel` — Cancel a run
+- `POST /insurance/underwriting/programs/{programId}/test-cases/runs/{runId}/accept` — Make a run the cases’ baseline
 
 ## Users
 
