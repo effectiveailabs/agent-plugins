@@ -91,6 +91,12 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /apps/deployments/{deploymentId}` — Get a deployment
 - `POST /apps/branch-publications` — Merge and publish an app branch
 - `POST /apps/release-uploads` — Upload a release bundle
+- `POST /apps/webhooks` — Create a signed app webhook
+- `GET /apps/webhooks` — List app webhooks
+- `GET /apps/webhooks/{webhookId}` — Get an app webhook
+- `DELETE /apps/webhooks/{webhookId}` — Delete an app webhook
+- `POST /apps/webhooks/{webhookId}/rotate-secret` — Rotate an app webhook signing secret
+- `GET /apps/event-deliveries` — List app event deliveries
 - `GET /apps/secrets` — List app secrets
 - `PUT /apps/secrets/{name}` — Set an app secret
 - `DELETE /apps/secrets/{name}` — Delete an app secret
