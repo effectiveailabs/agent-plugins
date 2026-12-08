@@ -439,6 +439,10 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `PATCH /records/{type}/{id}` — Update a record
 - `DELETE /records/{type}/{id}` — Delete a record
 - `GET /records/{type}/{id}/documents` — List a record’s documents
+- `POST /records/{type}/{id}/documents/attach` — Attach a file to a record
+- `POST /records/{type}/{id}/documents/copy` — Copy a file into a record’s documents
+- `PATCH /records/{type}/{id}/documents/{artifactId}` — Rename one of a record’s documents
+- `DELETE /records/{type}/{id}/documents/{artifactId}` — Detach a file from a record
 - `GET /records/{type}/{id}/documents/{artifactId}/download` — Download one of a record’s documents
 - `GET /records/{type}/{id}/history` — List a record’s history
 - `GET /records/{type}/{id}/relationships/{relationshipKey}` — List the records related to a record
