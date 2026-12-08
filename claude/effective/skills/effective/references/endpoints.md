@@ -432,6 +432,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 
 - `GET /records/types` — List record types
 - `GET /records/types/{type}` — Get a record type
+- `POST /records/search` — Search records and their documents
 - `GET /records/{type}` — List records of a type
 - `POST /records/{type}` — Create a record
 - `GET /records/{type}/{id}` — Get a record
@@ -439,6 +440,8 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `DELETE /records/{type}/{id}` — Delete a record
 - `GET /records/{type}/{id}/documents` — List a record’s documents
 - `GET /records/{type}/{id}/documents/{artifactId}/download` — Download one of a record’s documents
+- `GET /records/{type}/{id}/history` — List a record’s history
+- `GET /records/{type}/{id}/relationships/{relationshipKey}` — List the records related to a record
 
 ## Regulatory documents
 
