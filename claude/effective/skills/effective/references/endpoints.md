@@ -46,6 +46,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - [SERFF Insurance Types](#serff-insurance-types)
 - [Sessions](#sessions)
 - [Skills](#skills)
+- [Slack](#slack)
 - [Underwriting submissions](#underwriting-submissions)
 - [Underwriting test cases](#underwriting-test-cases)
 - [Users](#users)
@@ -513,6 +514,15 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /skills` — List available skills
 - `GET /skills/{skillId}/file` — Read one file of a skill
 - `GET /skills/{skillId}/bundle` — Download a skill for local agents
+
+## Slack
+
+- `GET /slack/channels` — List accessible Slack channels
+- `GET /slack/channels/{channelId}/messages` — List messages in a Slack channel
+- `POST /slack/channels/{channelId}/messages` — Post a message to a Slack channel
+- `GET /slack/channels/{channelId}/messages/{ts}/replies` — List replies in a Slack message thread
+- `GET /slack/users` — List Slack workspace users
+- `GET /slack/users/{userId}` — Get a Slack workspace user profile
 
 ## Underwriting submissions
 
