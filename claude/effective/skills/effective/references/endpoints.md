@@ -452,6 +452,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /records/types` — List record types
 - `GET /records/types/{type}` — Get a record type
 - `POST /records/search` — Search records and their documents
+- `POST /records/submissions/cleanup` — Preview or confirm the deletion of submission records
 - `GET /records/custom-types` — List custom record types
 - `POST /records/custom-types` — Define a custom record type
 - `GET /records/custom-types/{type}` — Get a custom record type
@@ -487,9 +488,12 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /projects/{projectId}/record-bots` — List a project’s record bots
 - `POST /projects/{projectId}/record-bots` — Create a record bot
 - `DELETE /projects/{projectId}/record-bots/{botId}` — Revoke a record bot
+- `POST /projects/{projectId}/record-search-rebuilds` — Rebuild the search of a project’s records
 - `GET /projects/{projectId}/record-type-grants` — List a project’s record type grants
 - `PUT /projects/{projectId}/record-type-grants/{recordType}` — Set a project’s grant on a record type
 - `DELETE /projects/{projectId}/record-type-grants/{recordType}` — Revoke a project’s grant on a record type
+- `PUT /projects/{projectId}/record-types/{recordType}` — Register a built-in record type in a project
+- `DELETE /projects/{projectId}/record-types/{recordType}` — Unregister a built-in record type from a project
 
 ## Regulatory documents
 
