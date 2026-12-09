@@ -134,7 +134,10 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /calendar/calendars/{calendarId}` — Get calendar metadata
 - `GET /calendar/calendars/{calendarId}/busy` — List busy intervals on an owned calendar
 - `GET /calendar/calendars/{calendarId}/events` — List events on an owned calendar
+- `POST /calendar/calendars/{calendarId}/events` — Create a personal calendar event
 - `GET /calendar/calendars/{calendarId}/events/{eventId}` — Get an event on an owned calendar
+- `PATCH /calendar/calendars/{calendarId}/events/{eventId}` — Update a personal calendar event
+- `POST /calendar/calendars/{calendarId}/events/{eventId}/respond` — Respond to a calendar invitation without email
 
 ## Carrier groups
 
