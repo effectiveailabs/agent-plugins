@@ -455,6 +455,8 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /records/{type}/{id}/history` — List a record’s history
 - `GET /records/{type}/{id}/relationships/{relationshipKey}` — List the records related to a record
 - `POST /records/{type}/import` — Import records of a custom type
+- `GET /records/{type}/{id}/comments` — List a record’s comments
+- `POST /records/{type}/{id}/comments` — Comment on a record
 - `GET /records/{type}/{id}/approvals` — List a record’s approvals
 - `POST /records/{type}/{id}/approvals` — Add an approval to a record
 - `PATCH /records/{type}/{id}/approvals/{approvalId}` — Change an approval
@@ -464,6 +466,9 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `POST /records/{type}/{id}/approvals/{approvalId}/approve` — Approve an approval
 - `POST /records/{type}/{id}/approvals/{approvalId}/reopen` — Reopen an approval
 - `GET /records/{type}/{id}/approvals/{approvalId}/history` — List an approval’s history
+- `GET /projects/{projectId}/record-bots` — List a project’s record bots
+- `POST /projects/{projectId}/record-bots` — Create a record bot
+- `DELETE /projects/{projectId}/record-bots/{botId}` — Revoke a record bot
 - `GET /projects/{projectId}/record-type-grants` — List a project’s record type grants
 - `PUT /projects/{projectId}/record-type-grants/{recordType}` — Set a project’s grant on a record type
 - `DELETE /projects/{projectId}/record-type-grants/{recordType}` — Revoke a project’s grant on a record type
