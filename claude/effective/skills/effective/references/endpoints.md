@@ -10,6 +10,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - [Apps](#apps)
 - [Artifacts](#artifacts)
 - [Assets](#assets)
+- [Calendar](#calendar)
 - [Carrier groups](#carrier-groups)
 - [Carriers](#carriers)
 - [Classifications](#classifications)
@@ -126,6 +127,14 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `PATCH /assets/{assetId}` — Update an Asset’s details
 - `DELETE /assets/{assetId}` — Unpublish an Asset
 - `PUT /assets/{assetId}/content` — Replace an Asset’s content
+
+## Calendar
+
+- `GET /calendar/calendars` — List calendars for a connected account
+- `GET /calendar/calendars/{calendarId}` — Get calendar metadata
+- `GET /calendar/calendars/{calendarId}/busy` — List busy intervals on an owned calendar
+- `GET /calendar/calendars/{calendarId}/events` — List events on an owned calendar
+- `GET /calendar/calendars/{calendarId}/events/{eventId}` — Get an event on an owned calendar
 
 ## Carrier groups
 
