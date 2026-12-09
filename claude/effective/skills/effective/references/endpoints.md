@@ -446,6 +446,15 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /records/{type}/{id}/documents/{artifactId}/download` — Download one of a record’s documents
 - `GET /records/{type}/{id}/history` — List a record’s history
 - `GET /records/{type}/{id}/relationships/{relationshipKey}` — List the records related to a record
+- `GET /records/{type}/{id}/approvals` — List a record’s approvals
+- `POST /records/{type}/{id}/approvals` — Add an approval to a record
+- `PATCH /records/{type}/{id}/approvals/{approvalId}` — Change an approval
+- `DELETE /records/{type}/{id}/approvals/{approvalId}` — Remove an approval from a record
+- `POST /records/{type}/{id}/approvals/{approvalId}/request` — Ask for an approval
+- `POST /records/{type}/{id}/approvals/{approvalId}/withdraw` — Withdraw a request for approval
+- `POST /records/{type}/{id}/approvals/{approvalId}/approve` — Approve an approval
+- `POST /records/{type}/{id}/approvals/{approvalId}/reopen` — Reopen an approval
+- `GET /records/{type}/{id}/approvals/{approvalId}/history` — List an approval’s history
 
 ## Regulatory documents
 
