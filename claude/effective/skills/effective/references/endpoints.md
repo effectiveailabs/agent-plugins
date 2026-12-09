@@ -87,6 +87,8 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /apps/apps/{appId}/background-runner` — Get whom an app’s background procedure runs act as
 - `PUT /apps/apps/{appId}/background-runner` — Turn on an app’s background procedure runs as you
 - `DELETE /apps/apps/{appId}/background-runner` — Turn off an app’s background procedure runs
+- `GET /apps/apps/{appId}/email-recipients` — Get an app’s email recipient grant
+- `PUT /apps/apps/{appId}/email-recipients` — Replace an app’s email recipient grant
 - `GET /apps/previews/{previewKey}` — Identify the source serving a hosted branch preview
 - `POST /apps/deployments` — Deploy an app
 - `GET /apps/deployments` — List an app’s deployments
