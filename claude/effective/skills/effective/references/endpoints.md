@@ -97,6 +97,12 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /apps/webhooks/{webhookId}` — Get an app webhook
 - `DELETE /apps/webhooks/{webhookId}` — Delete an app webhook
 - `POST /apps/webhooks/{webhookId}/rotate-secret` — Rotate an app webhook signing secret
+- `POST /apps/event-subscriptions` — Create an app event subscription
+- `GET /apps/event-subscriptions` — List app event subscriptions
+- `GET /apps/event-subscriptions/{subscriptionId}` — Get an app event subscription
+- `DELETE /apps/event-subscriptions/{subscriptionId}` — Delete an app event subscription
+- `POST /apps/event-subscriptions/{subscriptionId}/pause` — Pause an app event subscription
+- `POST /apps/event-subscriptions/{subscriptionId}/resume` — Resume an app event subscription
 - `GET /apps/event-deliveries` — List app event deliveries
 - `GET /apps/secrets` — List app secrets
 - `PUT /apps/secrets/{name}` — Set an app secret
