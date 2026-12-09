@@ -15,6 +15,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - [Carriers](#carriers)
 - [Classifications](#classifications)
 - [Companies](#companies)
+- [Connections](#connections)
 - [Email addresses](#email-addresses)
 - [Files](#files)
 - [Filing objections](#filing-objections)
@@ -162,6 +163,16 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /insurance/managed-filings/companies` — Find companies for filing preparation
 - `POST /insurance/managed-filings/companies` — Create a company for filing preparation
 - `GET /insurance/managed-filings/companies/{id}` — Get one company for filing preparation
+
+## Connections
+
+- `GET /connection-providers` — List connection providers
+- `GET /connections` — List connections
+- `POST /connections` — Create a connection
+- `GET /connections/{connectionId}` — Get a connection
+- `PATCH /connections/{connectionId}` — Update a connection
+- `DELETE /connections/{connectionId}` — Delete a connection
+- `POST /connections/{connectionId}/check` — Check a connection
 
 ## Email addresses
 
