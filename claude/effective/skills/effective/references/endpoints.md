@@ -433,6 +433,13 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /records/types` — List record types
 - `GET /records/types/{type}` — Get a record type
 - `POST /records/search` — Search records and their documents
+- `GET /records/custom-types` — List custom record types
+- `POST /records/custom-types` — Define a custom record type
+- `GET /records/custom-types/{type}` — Get a custom record type
+- `PATCH /records/custom-types/{type}` — Change a custom record type
+- `DELETE /records/custom-types/{type}` — Delete a custom record type
+- `GET /records/custom-types/{type}/grants` — Get the projects that use a custom record type
+- `PUT /records/custom-types/{type}/grants` — Replace the projects that use a custom record type
 - `GET /records/{type}` — List records of a type
 - `POST /records/{type}` — Create a record
 - `GET /records/{type}/{id}` — Get a record
@@ -446,6 +453,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /records/{type}/{id}/documents/{artifactId}/download` — Download one of a record’s documents
 - `GET /records/{type}/{id}/history` — List a record’s history
 - `GET /records/{type}/{id}/relationships/{relationshipKey}` — List the records related to a record
+- `POST /records/{type}/import` — Import records of a custom type
 - `GET /records/{type}/{id}/approvals` — List a record’s approvals
 - `POST /records/{type}/{id}/approvals` — Add an approval to a record
 - `PATCH /records/{type}/{id}/approvals/{approvalId}` — Change an approval
@@ -455,6 +463,9 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `POST /records/{type}/{id}/approvals/{approvalId}/approve` — Approve an approval
 - `POST /records/{type}/{id}/approvals/{approvalId}/reopen` — Reopen an approval
 - `GET /records/{type}/{id}/approvals/{approvalId}/history` — List an approval’s history
+- `GET /projects/{projectId}/record-type-grants` — List a project’s record type grants
+- `PUT /projects/{projectId}/record-type-grants/{recordType}` — Set a project’s grant on a record type
+- `DELETE /projects/{projectId}/record-type-grants/{recordType}` — Revoke a project’s grant on a record type
 
 ## Regulatory documents
 
