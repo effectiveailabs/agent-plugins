@@ -504,10 +504,10 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `DELETE /projects/{projectId}/record-bots/{botId}` — Revoke a record bot
 - `POST /projects/{projectId}/record-search-rebuilds` — Rebuild the search of a project’s records
 - `GET /projects/{projectId}/record-type-grants` — List a project’s record type grants
-- `PUT /projects/{projectId}/record-type-grants/{recordType}` — Set a project’s grant on a record type
-- `DELETE /projects/{projectId}/record-type-grants/{recordType}` — Revoke a project’s grant on a record type
-- `PUT /projects/{projectId}/record-types/{recordType}` — Register a built-in record type in a project
-- `DELETE /projects/{projectId}/record-types/{recordType}` — Unregister a built-in record type from a project
+- `PUT /projects/{projectId}/record-type-grants/{type}` — Set a project’s grant on a record type
+- `DELETE /projects/{projectId}/record-type-grants/{type}` — Revoke a project’s grant on a record type
+- `PUT /projects/{projectId}/record-types/{type}` — Register a built-in record type in a project
+- `DELETE /projects/{projectId}/record-types/{type}` — Unregister a built-in record type from a project
 
 ## Regulatory documents
 
