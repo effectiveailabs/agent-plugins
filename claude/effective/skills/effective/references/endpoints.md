@@ -382,6 +382,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 
 - `POST /procedures/runs` — Start a procedure run
 - `GET /procedures/runs` — List procedure runs
+- `POST /procedures/runs/search` — Search procedure runs
 - `GET /procedures/runs/{runId}` — Get a procedure run
 - `POST /procedures/runs/{runId}/cancel` — Cancel a procedure run
 - `GET /procedures/runs/{runId}/browsers/{namespace}/preview` — Get preview or replay metadata for a procedure run browser
