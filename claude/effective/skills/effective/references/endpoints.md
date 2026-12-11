@@ -678,6 +678,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /rsl/{id}/releases` — List program releases
 - `GET /rsl/{id}/releases/{releaseVersion}` — Get a program release
 - `GET /rsl/{id}/releases/{releaseVersion}/download` — Download a program release bundle
+- `GET /rsl/{id}/releases/{releaseVersion}/tables/{table}/keys` — List the keys of a table in a program release
 - `GET /rsl/{id}/releases/{releaseVersion}/contract` — Get the contract of a program release
 - `POST /rsl/{id}/releases/{releaseVersion}/evaluate` — Evaluate a program release
 - `GET /rsl/{id}/releases/{releaseVersion}/{alias}/contract` — Get the contract of a used rater of a program release
