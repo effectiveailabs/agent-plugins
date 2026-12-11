@@ -33,6 +33,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - [NAIC statutory data](#naic-statutory-data)
 - [Objections](#objections)
 - [OSHA](#osha)
+- [Policy Desk](#policy-desk)
 - [Procedure runs](#procedure-runs)
 - [Procedure tasks](#procedure-tasks)
 - [Procedure triggers](#procedure-triggers)
@@ -377,6 +378,10 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /insurance/osha/accidents/{summaryNr}/injuries` — List an accident’s injured workers
 - `GET /insurance/osha/search` — Search OSHA narratives
 - `GET /insurance/osha/incidence-rates` — Get OSHA incidence rates for an industry
+
+## Policy Desk
+
+- `PUT /policy-desk/requests/{requestId}/assignee` — Assign a Policy Desk request
 
 ## Procedure runs
 
