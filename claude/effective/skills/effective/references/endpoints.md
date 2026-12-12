@@ -19,6 +19,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - [Files](#files)
 - [Filing objections](#filing-objections)
 - [Filings](#filings)
+- [Florida Market Share](#florida-market-share)
 - [Form comparisons](#form-comparisons)
 - [Groups](#groups)
 - [Insurance Types](#insurance-types)
@@ -209,6 +210,11 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /insurance/filings/{filingId}/forms` — List extracted filing forms
 - `GET /insurance/filings/{filingId}/rate-impact` — Get extracted filing rate impact
 - `GET /insurance/filings/{filingId}/forms/{id}` — Get one extracted filing form
+
+## Florida Market Share
+
+- `GET /insurance/fl-mir/periods` — List Florida OIR market share periods
+- `GET /insurance/fl-mir/snapshots` — List Florida OIR market share snapshot rows
 
 ## Form comparisons
 
