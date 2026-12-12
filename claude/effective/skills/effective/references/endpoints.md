@@ -122,6 +122,8 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /artifacts/{artifactId}` — Get artifact metadata and content links
 - `GET /artifacts/{artifactId}/text` — Read a bounded chunk of extracted artifact text
 - `GET /artifacts/{artifactId}/download` — Download one immutable artifact version
+- `POST /artifacts` — Create a text artifact in the Vault
+- `PUT /artifacts/{artifactId}/content` — Replace an artifact’s text
 
 ## Assets
 
