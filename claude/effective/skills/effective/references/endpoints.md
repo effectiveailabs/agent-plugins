@@ -449,7 +449,11 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 ## Projects
 
 - `GET /projects` — List projects
+- `POST /projects` — Create a project
 - `GET /projects/{projectId}` — Get a project
+- `PATCH /projects/{projectId}` — Change a project
+- `POST /projects/{projectId}/archive` — Archive a project
+- `POST /projects/{projectId}/restore` — Restore an archived project
 
 ## Rater rebuilds
 
