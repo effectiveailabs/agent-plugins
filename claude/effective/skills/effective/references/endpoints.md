@@ -423,6 +423,9 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /procedures/procedures/{procedureId}/versions/{version}` — Get a procedure version
 - `GET /procedures/procedures/{procedureId}/versions/{version}/source` — Read the retained source and tests for one procedure version
 - `POST /procedures/procedures/{procedureId}/live` — Set a procedure’s live version
+- `GET /procedures/installations` — List the procedures installed in a project
+- `PUT /procedures/installations/{procedureId}` — Install a procedure in a project
+- `DELETE /procedures/installations/{procedureId}` — Remove a procedure from a project
 
 ## Product timelines
 
@@ -554,6 +557,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `POST /sessions` — Start a session with the Effective agent
 - `GET /sessions` — List sessions
 - `GET /sessions/{id}` — Read a session
+- `POST /sessions/{id}/move` — Move a session into a project
 - `POST /sessions/{id}/messages` — Send a message to a session
 - `GET /sessions/{id}/messages` — List the conversation
 - `GET /sessions/{id}/messages/{messageId}` — Read a sent message and its reply
