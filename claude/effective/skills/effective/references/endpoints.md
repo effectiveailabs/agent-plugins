@@ -412,11 +412,13 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 
 ## Procedures
 
+- `POST /procedures/procedures/check` — Check procedure source and mocked tests
 - `POST /procedures/procedures` — Publish a procedure version
 - `GET /procedures/procedures` — List procedures
 - `GET /procedures/procedures/{procedureId}` — Get a procedure
 - `GET /procedures/procedures/{procedureId}/versions` — List a procedure’s versions
 - `GET /procedures/procedures/{procedureId}/versions/{version}` — Get a procedure version
+- `GET /procedures/procedures/{procedureId}/versions/{version}/source` — Read the retained source and tests for one procedure version
 - `POST /procedures/procedures/{procedureId}/live` — Set a procedure’s live version
 
 ## Product timelines
