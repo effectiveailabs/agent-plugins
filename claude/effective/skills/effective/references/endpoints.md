@@ -115,6 +115,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /apps/logs` — List app logs
 - `POST /apps/sign-ins` — Sign a browser in to an app
 - `GET /apps/source` — Download an app’s source
+- `POST /apps/git-access` — Get temporary Git access to an app
 - `POST /apps/source-commits` — Save an app’s source
 
 ## Artifacts
