@@ -313,6 +313,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /insurance/rating-programs/{id}/versions/{version}/download` — Download a market rater version
 - `GET /insurance/rating-programs/{id}/versions/{version}/manual-file` — Read a rating manual file
 - `GET /insurance/rating-programs/{id}/versions/{version}/export` — Export a rating manual file
+- `GET /insurance/rating-programs/{id}/editions` — List a market rater’s editions
 
 ## MGAs
 
