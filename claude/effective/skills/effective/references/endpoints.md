@@ -16,6 +16,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - [Companies](#companies)
 - [Connections](#connections)
 - [Email addresses](#email-addresses)
+- [Extraction packets](#extraction-packets)
 - [Files](#files)
 - [Filing objections](#filing-objections)
 - [Filings](#filings)
@@ -24,6 +25,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - [Groups](#groups)
 - [Insurance Types](#insurance-types)
 - [Jurisdictions](#jurisdictions)
+- [LLM](#llm)
 - [Loss reviews](#loss-reviews)
 - [Managed Filing Checks](#managed-filing-checks)
 - [Managed Filings](#managed-filings)
@@ -193,6 +195,19 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /email/addresses/{addressId}/held-emails/{heldEmailId}` — Read a held email
 - `POST /email/addresses/{addressId}/held-emails/{heldEmailId}/resolve` — Resolve a held email
 
+## Extraction packets
+
+- `POST /extraction/packets` — Create an extraction packet
+- `GET /extraction/packets` — List extraction packets
+- `GET /extraction/packets/{packetId}` — Get an extraction packet
+- `DELETE /extraction/packets/{packetId}` — Delete an extraction packet
+- `POST /extraction/packets/{packetId}/uploads` — Start a file upload into an extraction packet
+- `POST /extraction/packets/{packetId}/uploads/complete` — Complete a file upload into an extraction packet
+- `GET /extraction/packets/{packetId}/files` — List the files of an extraction packet
+- `POST /extraction/packets/{packetId}/reads` — Start a read of an extraction packet
+- `GET /extraction/packets/{packetId}/reads` — List the reads of an extraction packet
+- `GET /extraction/packets/{packetId}/reads/{readId}` — Get a read of an extraction packet
+
 ## Files
 
 - `GET /files/{fileId}/download` — Download one immutable file version (Deprecated; works until at least 2027-03-01)
@@ -245,6 +260,10 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /insurance/managed-filings/jurisdictions` — Find jurisdictions for filing preparation
 - `POST /insurance/managed-filings/jurisdictions` — Create a jurisdiction for filing preparation
 - `GET /insurance/managed-filings/jurisdictions/{id}` — Get one jurisdiction for filing preparation
+
+## LLM
+
+- `GET /llm/models` — List language models
 
 ## Loss reviews
 
