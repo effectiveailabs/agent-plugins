@@ -484,6 +484,10 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `PATCH /projects/{projectId}` — Change a project
 - `POST /projects/{projectId}/archive` — Archive a project
 - `POST /projects/{projectId}/restore` — Restore an archived project
+- `GET /projects/{projectId}/memories` — List a project’s memory
+- `GET /projects/{projectId}/memories/{slug}` — Read one project memory
+- `PUT /projects/{projectId}/memories/{slug}` — Save a project memory
+- `DELETE /projects/{projectId}/memories/{slug}` — Delete a project memory
 
 ## Rater rebuilds
 
