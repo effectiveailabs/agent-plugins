@@ -14,10 +14,16 @@ Do not present an answer as coming from Effective before a tool call succeeds.
 
 ## Find the endpoint
 
-Start with `discover`, giving the user's request as `query` and their goal as
-`intent`. Treat its ranked endpoints as candidates: check the top few against
-the task, open the guide pages it cites for the workflow, and use `inspect` for
-exact inputs. Called with no arguments, `discover` lists common starting
+When the connector has a tool for the task, start with it: `filings` for
+catalog filings and objection letters, `artifacts` for Vault files and Assets,
+`projects` for projects and their memory, `agent` to hand work to Effective's
+agent, `procedures` for workflows and `apps` for apps.
+
+Otherwise start with `discover`, giving the user's request as `query` and their
+goal as `intent`. Treat its ranked endpoints as candidates: check the top few
+against the task, open the guide pages it cites for the workflow, and use
+`inspect` for exact inputs. Call each endpoint with the tool `discover` names
+after it. Called with no arguments, `discover` lists common starting
 endpoints, categories and every guide.
 
 When you already know the capability, pick it from
@@ -33,6 +39,8 @@ When you already know the capability, pick it from
   intact.
 - Follow `nextCursor` until the answer is complete, or say that more pages
   remain.
+- When `discover` labels a searching or listing POST `list` or a domain tool,
+  it is a read: call that tool, not `mutate`.
 - Change data with `mutate` only within what the user asked. Confirm the target
   and required inputs first; finding an endpoint does not authorize a change.
 
@@ -46,21 +54,12 @@ When you already know the capability, pick it from
 
 Keep API keys and private device codes out of conversations and logs. Never ask the user to paste a key.
 
-## Inbound email
-
-- Use `POST /email/addresses` to connect an agent, Project, procedure, or underwriting program to
-  a dedicated inbox. Use `POST /email/inboxes` only when an administrator wants an inbox before
-  choosing its workflow. Provisioning costs 4 credits at activation and on each monthly anniversary.
-- To recover an interrupted create, reuse the same inbox name or the same workflow and inbox
-  selection. On `409` with `Max limit reached, contact support`, use an existing unconnected
-  inbox if the workflow owner approves it, or direct the user to Effective support.
-- List and read inbox mail using `/email/inboxes` with workspace-admin access. For the difference
-  between reading mail and authorizing a workflow, see [Receive email at an address](https://docs.effectiveai.app/guides/email-addresses).
-
 ## Files
 
 Every stored file is an artifact. A `fileId` in any result is the same ID as
-`artifactId`; use it in the artifact URIs below. The older `effective://api/files/...`
+`artifactId`. When the connector has the `artifacts` tool, use it to read,
+download, browse, list, create and update files. Use the artifact URIs below
+without it, and always for a small file's `/contents`. The older `effective://api/files/...`
 URIs are deprecated.
 
 - Read a file's text from `effective://api/artifacts/{artifactId}/text`, in pages, or
@@ -91,6 +90,7 @@ These are starting points, not fixed sequences.
 | “What objections keep coming up for this line in this state?” | List filing objection letters by state and sub-TOI, read them and group the recurring issues. Only extracted SERFF letters are covered. |
 | “Check this employer's OSHA record.” | Match the employer, read its OSHA profile and events, and compare its injury rates with its industry. A missing Form 300A is not a clean record. |
 | “Review these objections and draft a response.” | Read the objection letters and filing documents, draft an evidence-based response, and add a comment if asked. A draft or workspace edit is not submission to a regulator. |
+| “Give this agent, project or procedure its own email address.” | Read the [Receive email at an address](https://docs.effectiveai.app/guides/email-addresses) guide first. Each address costs 4 credits at activation and every month, so confirm with the user before creating one. |
 | “Check whether this filing is ready and resolve the findings.” | Find the filing-check and pre-review operations, start the requested review, read its findings and update records within the user's instructions. |
 
 For other insurance work, such as triaging submissions, reconciling loss runs,
