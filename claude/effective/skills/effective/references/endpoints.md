@@ -650,7 +650,8 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 ## Underwriting test cases
 
 - `GET /insurance/underwriting/programs/{programId}/test-cases` — List a program’s test cases
-- `POST /insurance/underwriting/programs/{programId}/test-cases` — Keep a submission’s answers as a test case
+- `POST /insurance/underwriting/programs/{programId}/test-cases` — Add a test case
+- `PATCH /insurance/underwriting/programs/{programId}/test-cases/{caseId}` — Rename a test case or say what it should be decided as
 - `DELETE /insurance/underwriting/programs/{programId}/test-cases/{caseId}` — Remove a test case
 - `POST /insurance/underwriting/programs/{programId}/test-cases/runs` — Start a run of a program’s test cases
 - `GET /insurance/underwriting/programs/{programId}/test-cases/runs` — List a program’s runs
