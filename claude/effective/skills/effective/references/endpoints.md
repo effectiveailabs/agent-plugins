@@ -126,6 +126,8 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /artifacts/{artifactId}` — Get artifact metadata and content links (artifacts, op: info)
 - `GET /artifacts/{artifactId}/text` — Read a bounded chunk of extracted artifact text (artifacts, op: read; or filings, op: document_text)
 - `GET /artifacts/{artifactId}/download` — Download one immutable artifact version (artifacts, op: download)
+- `POST /artifacts/uploads` — Upload a document to the Vault (artifacts, op: upload)
+- `POST /artifacts/uploads/complete` — Save an uploaded document (artifacts, op: complete)
 - `POST /artifacts` — Create a text artifact in the Vault (artifacts, op: create)
 - `PUT /artifacts/{artifactId}/content` — Replace an artifact’s text (artifacts, op: update)
 
