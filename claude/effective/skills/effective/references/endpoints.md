@@ -597,9 +597,9 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 
 ## Skills
 
-- `POST /skills/publications` — Publish a complete immutable team or project skill
-- `GET /skills/{skillId}/snapshot` — Download an editable team or project skill snapshot
-- `DELETE /skills/{skillId}` — Delete a published team or project skill
+- `POST /skills/publications` — Publish a complete immutable team, project or personal skill
+- `GET /skills/{skillId}/snapshot` — Download an editable team, project or personal skill snapshot
+- `DELETE /skills/{skillId}` — Delete a published team, project or personal skill
 - `GET /skills/{skillId}` — Get skill metadata and file manifest
 - `GET /skills` — List available skills
 - `GET /skills/{skillId}/file` — Read one file of a skill
