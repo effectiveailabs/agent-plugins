@@ -1,6 +1,6 @@
 # Effective API endpoints
 
-Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a task, and `inspect` returns current inputs and responses. In MCP tools, use a path as `effective://api<path>`. With an API key, follow https://docs.effectiveai.app/getting-started/agent-setup.md to call it directly.
+Every current Effective API endpoint, grouped by area. `discover` ranks endpoints for a task, and `inspect` returns current inputs and responses. When a line names a tool and op and the connector has that tool, call the endpoint through it. Otherwise use a path as `effective://api<path>`: `list` or `read` for anything that reads, including most POSTs that search or list (`inspect` shows the tool an endpoint needs), and `mutate` only for a change the user asked for. With an API key, follow https://docs.effectiveai.app/getting-started/agent-setup.md to call it directly.
 
 ## Contents
 
@@ -17,7 +17,6 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - [Connections](#connections)
 - [Email addresses](#email-addresses)
 - [Extraction packets](#extraction-packets)
-- [Files](#files)
 - [Filing objections](#filing-objections)
 - [Filings](#filings)
 - [Florida Market Share](#florida-market-share)
@@ -79,28 +78,28 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 
 ## Answers
 
-- `POST /answers` — Schedule an answer to a question
-- `GET /answers/{id}` — Get answer status or completed result
+- `POST /answers` — Schedule an answer to a question (agent, op: ask)
+- `GET /answers/{id}` — Get answer status or completed result (agent, op: answer)
 
 ## Apps
 
-- `POST /apps/apps` — Create an app
-- `GET /apps/apps` — List apps
-- `GET /apps/apps/{appId}` — Get an app
+- `POST /apps/apps` — Create an app (apps, op: author, action: create)
+- `GET /apps/apps` — List apps (apps, op: list)
+- `GET /apps/apps/{appId}` — Get an app (apps, op: get)
 - `GET /apps/apps/{appId}/background-runner` — Get whom an app’s background procedure runs act as
 - `PUT /apps/apps/{appId}/background-runner` — Turn on an app’s background procedure runs as you
 - `DELETE /apps/apps/{appId}/background-runner` — Turn off an app’s background procedure runs
 - `GET /apps/apps/{appId}/email-recipients` — Get an app’s email recipient grant
 - `PUT /apps/apps/{appId}/email-recipients` — Replace an app’s email recipient grant
-- `GET /apps/tools` — List a published app’s tools
-- `POST /apps/tool-calls` — Call a published app tool
+- `GET /apps/tools` — List a published app’s tools (apps, op: get)
+- `POST /apps/tool-calls` — Call a published app tool (apps, op: call)
 - `GET /apps/previews/{previewKey}` — Identify the source serving a hosted branch preview
-- `POST /apps/deployments` — Deploy an app
-- `GET /apps/deployments` — List an app’s deployments
-- `POST /apps/apps/{appId}/live` — Set the live deployment
-- `GET /apps/deployments/{deploymentId}` — Get a deployment
+- `POST /apps/deployments` — Deploy an app (apps, op: preview, action: deploy; or op: deployments, action: publish)
+- `GET /apps/deployments` — List an app’s deployments (apps, op: deployments, action: list)
+- `POST /apps/apps/{appId}/live` — Set the live deployment (apps, op: deployments, action: rollback)
+- `GET /apps/deployments/{deploymentId}` — Get a deployment (apps, op: deployments, action: get)
 - `POST /apps/branch-publications` — Merge and publish an app branch
-- `POST /apps/release-uploads` — Upload a release bundle
+- `POST /apps/release-uploads` — Upload a release bundle (apps, op: preview, action: prepare or complete)
 - `POST /apps/webhooks` — Create a signed app webhook
 - `GET /apps/webhooks` — List app webhooks
 - `GET /apps/webhooks/{webhookId}` — Get an app webhook
@@ -116,24 +115,24 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /apps/secrets` — List app secrets
 - `PUT /apps/secrets/{name}` — Set an app secret
 - `DELETE /apps/secrets/{name}` — Delete an app secret
-- `GET /apps/logs` — List app logs
-- `POST /apps/sign-ins` — Sign a browser in to an app
+- `GET /apps/logs` — List app logs (apps, op: logs)
+- `POST /apps/sign-ins` — Sign a browser in to an app (apps, op: preview, action: signIn)
 - `GET /apps/source` — Download an app’s source
-- `POST /apps/git-access` — Get temporary Git access to an app
+- `POST /apps/git-access` — Get temporary Git access to an app (apps, op: author, action: source)
 - `POST /apps/source-commits` — Save an app’s source
 
 ## Artifacts
 
-- `GET /artifacts/{artifactId}` — Get artifact metadata and content links
-- `GET /artifacts/{artifactId}/text` — Read a bounded chunk of extracted artifact text
-- `GET /artifacts/{artifactId}/download` — Download one immutable artifact version
-- `POST /artifacts` — Create a text artifact in the Vault
-- `PUT /artifacts/{artifactId}/content` — Replace an artifact’s text
+- `GET /artifacts/{artifactId}` — Get artifact metadata and content links (artifacts, op: info)
+- `GET /artifacts/{artifactId}/text` — Read a bounded chunk of extracted artifact text (artifacts, op: read; or filings, op: document_text)
+- `GET /artifacts/{artifactId}/download` — Download one immutable artifact version (artifacts, op: download)
+- `POST /artifacts` — Create a text artifact in the Vault (artifacts, op: create)
+- `PUT /artifacts/{artifactId}/content` — Replace an artifact’s text (artifacts, op: update)
 
 ## Assets
 
 - `POST /assets` — Publish an Asset
-- `GET /assets` — List Assets
+- `GET /assets` — List Assets (artifacts, op: list)
 - `GET /assets/{assetId}` — Get an Asset
 - `PATCH /assets/{assetId}` — Update an Asset’s details
 - `DELETE /assets/{assetId}` — Unpublish an Asset
@@ -208,28 +207,22 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 - `GET /extraction/packets/{packetId}/reads` — List the reads of an extraction packet
 - `GET /extraction/packets/{packetId}/reads/{readId}` — Get a read of an extraction packet
 
-## Files
-
-- `GET /files/{fileId}/download` — Download one immutable file version (Deprecated; works until at least 2027-03-01)
-- `GET /files/{fileId}/text` — Read a bounded chunk of existing extracted text (Deprecated; works until at least 2027-03-01)
-- `GET /files/{fileId}` — Get file metadata and content links (Deprecated; works until at least 2027-03-01)
-
 ## Filing objections
 
-- `GET /insurance/filing-objections` — Find extracted objection letters
-- `GET /insurance/filing-objections/{objectionId}` — Read an extracted objection letter
+- `GET /insurance/filing-objections` — Find extracted objection letters (filings, op: objections)
+- `GET /insurance/filing-objections/{objectionId}` — Read an extracted objection letter (filings, op: objections)
 
 ## Filings
 
-- `POST /insurance/filings/search` — Search filings
-- `GET /insurance/filings` — List catalog filings
-- `GET /insurance/filings/{filingId}` — Get a catalog filing
-- `GET /insurance/filings/{filingId}/files` — List stored filing files
+- `POST /insurance/filings/search` — Search filings (filings, op: search)
+- `GET /insurance/filings` — List catalog filings (filings, op: browse)
+- `GET /insurance/filings/{filingId}` — Get a catalog filing (filings, op: get)
+- `GET /insurance/filings/{filingId}/files` — List stored filing files (filings, op: documents)
 - `GET /insurance/filings/{filingId}/source-documents` — List source-declared filing documents and forms
 - `POST /insurance/filings/{filingId}/document-refresh` — Request a document refresh for a Florida filing
-- `GET /insurance/filings/{filingId}/forms` — List extracted filing forms
-- `GET /insurance/filings/{filingId}/rate-impact` — Get extracted filing rate impact
-- `GET /insurance/filings/{filingId}/forms/{id}` — Get one extracted filing form
+- `GET /insurance/filings/{filingId}/forms` — List extracted filing forms (filings, op: forms)
+- `GET /insurance/filings/{filingId}/rate-impact` — Get extracted filing rate impact (filings, op: rate_impact)
+- `GET /insurance/filings/{filingId}/forms/{id}` — Get one extracted filing form (filings, op: forms)
 
 ## Florida Market Share
 
@@ -408,44 +401,44 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 
 ## Procedure runs
 
-- `POST /procedures/runs` — Start a procedure run
-- `GET /procedures/runs` — List procedure runs
-- `POST /procedures/runs/search` — Search procedure runs
-- `GET /procedures/runs/{runId}` — Get a procedure run
-- `POST /procedures/runs/{runId}/cancel` — Cancel a procedure run
+- `POST /procedures/runs` — Start a procedure run (procedures, op: run)
+- `GET /procedures/runs` — List procedure runs (procedures, op: runs, action: list)
+- `POST /procedures/runs/search` — Search procedure runs (procedures, op: runs, action: list)
+- `GET /procedures/runs/{runId}` — Get a procedure run (procedures, op: runs, action: get)
+- `POST /procedures/runs/{runId}/cancel` — Cancel a procedure run (procedures, op: runs, action: cancel)
 - `GET /procedures/runs/{runId}/browsers/{namespace}/preview` — Get preview or replay metadata for a procedure run browser
 - `DELETE /procedure-runs/{runId}` — Delete a finished procedure run (Deprecated; works until at least 2027-03-01)
 
 ## Procedure tasks
 
-- `GET /procedures/tasks` — List procedure tasks
-- `GET /procedures/tasks/{taskId}` — Get a procedure task
-- `POST /procedures/tasks/{taskId}/submissions` — Answer a procedure task
+- `GET /procedures/tasks` — List procedure tasks (procedures, op: tasks, action: list)
+- `GET /procedures/tasks/{taskId}` — Get a procedure task (procedures, op: tasks, action: get)
+- `POST /procedures/tasks/{taskId}/submissions` — Answer a procedure task (procedures, op: tasks, action: respond)
 
 ## Procedure triggers
 
-- `POST /procedures/triggers` — Create a procedure trigger
-- `GET /procedures/triggers` — List procedure triggers
-- `GET /procedures/triggers/{id}` — Get a procedure trigger
-- `PUT /procedures/triggers/{id}` — Replace a procedure trigger’s spec
-- `DELETE /procedures/triggers/{id}` — Delete a procedure trigger
-- `POST /procedures/triggers/{id}/enable` — Enable a procedure trigger
-- `POST /procedures/triggers/{id}/disable` — Disable a procedure trigger
+- `POST /procedures/triggers` — Create a procedure trigger (procedures, op: triggers, action: create)
+- `GET /procedures/triggers` — List procedure triggers (procedures, op: triggers, action: list)
+- `GET /procedures/triggers/{id}` — Get a procedure trigger (procedures, op: triggers, action: get)
+- `PUT /procedures/triggers/{id}` — Replace a procedure trigger’s spec (procedures, op: triggers, action: update)
+- `DELETE /procedures/triggers/{id}` — Delete a procedure trigger (procedures, op: triggers, action: delete)
+- `POST /procedures/triggers/{id}/enable` — Enable a procedure trigger (procedures, op: triggers, action: enable)
+- `POST /procedures/triggers/{id}/disable` — Disable a procedure trigger (procedures, op: triggers, action: disable)
 - `POST /procedures/triggers/{id}/run-now` — Run a procedure trigger now
 
 ## Procedures
 
-- `POST /procedures/procedures/check` — Check procedure source and mocked tests
-- `POST /procedures/procedures` — Publish a procedure version
-- `GET /procedures/procedures` — List procedures
-- `GET /procedures/procedures/{procedureId}` — Get a procedure
-- `GET /procedures/procedures/{procedureId}/versions` — List a procedure’s versions
-- `GET /procedures/procedures/{procedureId}/versions/{version}` — Get a procedure version
-- `GET /procedures/procedures/{procedureId}/versions/{version}/source` — Read the retained source and tests for one procedure version
-- `POST /procedures/procedures/{procedureId}/live` — Set a procedure’s live version
-- `GET /procedures/installations` — List the procedures installed in a project
-- `PUT /procedures/installations/{procedureId}` — Install a procedure in a project
-- `DELETE /procedures/installations/{procedureId}` — Remove a procedure from a project
+- `POST /procedures/procedures/check` — Check procedure source and mocked tests (procedures, op: author, action: check)
+- `POST /procedures/procedures` — Publish a procedure version (procedures, op: author, action: publish)
+- `GET /procedures/procedures` — List procedures (procedures, op: list)
+- `GET /procedures/procedures/{procedureId}` — Get a procedure (procedures, op: get)
+- `GET /procedures/procedures/{procedureId}/versions` — List a procedure’s versions (procedures, op: author, action: versions)
+- `GET /procedures/procedures/{procedureId}/versions/{version}` — Get a procedure version (procedures, op: get)
+- `GET /procedures/procedures/{procedureId}/versions/{version}/source` — Read the retained source and tests for one procedure version (procedures, op: get, includeSource: true)
+- `POST /procedures/procedures/{procedureId}/live` — Set a procedure’s live version (procedures, op: author, action: promote)
+- `GET /procedures/installations` — List the procedures installed in a project (procedures, op: installs, action: list)
+- `PUT /procedures/installations/{procedureId}` — Install a procedure in a project (procedures, op: installs, action: add)
+- `DELETE /procedures/installations/{procedureId}` — Remove a procedure from a project (procedures, op: installs, action: remove)
 
 ## Product timelines
 
@@ -478,16 +471,16 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 
 ## Projects
 
-- `GET /projects` — List projects
-- `POST /projects` — Create a project
-- `GET /projects/{projectId}` — Get a project
-- `PATCH /projects/{projectId}` — Change a project
-- `POST /projects/{projectId}/archive` — Archive a project
-- `POST /projects/{projectId}/restore` — Restore an archived project
-- `GET /projects/{projectId}/memories` — List a project’s memory
-- `GET /projects/{projectId}/memories/{slug}` — Read one project memory
-- `PUT /projects/{projectId}/memories/{slug}` — Save a project memory
-- `DELETE /projects/{projectId}/memories/{slug}` — Delete a project memory
+- `GET /projects` — List projects (projects, op: list)
+- `POST /projects` — Create a project (projects, op: create)
+- `GET /projects/{projectId}` — Get a project (projects, op: get)
+- `PATCH /projects/{projectId}` — Change a project (projects, op: update)
+- `POST /projects/{projectId}/archive` — Archive a project (projects, op: archive)
+- `POST /projects/{projectId}/restore` — Restore an archived project (projects, op: restore)
+- `GET /projects/{projectId}/memories` — List a project’s memory (projects, op: memory, action: list)
+- `GET /projects/{projectId}/memories/{slug}` — Read one project memory (projects, op: memory, action: get)
+- `PUT /projects/{projectId}/memories/{slug}` — Save a project memory (projects, op: memory, action: save)
+- `DELETE /projects/{projectId}/memories/{slug}` — Delete a project memory (projects, op: memory, action: delete)
 
 ## Rater rebuilds
 
@@ -578,16 +571,16 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 
 ## Sessions
 
-- `POST /sessions` — Start a session with the Effective agent
-- `GET /sessions` — List sessions
-- `GET /sessions/{id}` — Read a session
+- `POST /sessions` — Start a session with the Effective agent (agent, op: start)
+- `GET /sessions` — List sessions (agent, op: sessions)
+- `GET /sessions/{id}` — Read a session (agent, op: sessions)
 - `POST /sessions/{id}/move` — Move a session into a project
-- `POST /sessions/{id}/messages` — Send a message to a session
-- `GET /sessions/{id}/messages` — List the conversation
-- `GET /sessions/{id}/messages/{messageId}` — Read a sent message and its reply
-- `POST /sessions/{id}/messages/{messageId}/cancel` — Cancel a session message
-- `POST /sessions/{id}/messages/{messageId}/user-input` — Answer the agent’s questions
-- `GET /sessions/{id}/files` — List files the agent produced
+- `POST /sessions/{id}/messages` — Send a message to a session (agent, op: send)
+- `GET /sessions/{id}/messages` — List the conversation (agent, op: messages)
+- `GET /sessions/{id}/messages/{messageId}` — Read a sent message and its reply (agent, op: reply)
+- `POST /sessions/{id}/messages/{messageId}/cancel` — Cancel a session message (agent, op: cancel)
+- `POST /sessions/{id}/messages/{messageId}/user-input` — Answer the agent’s questions (agent, op: respond)
+- `GET /sessions/{id}/files` — List files the agent produced (agent, op: files)
 
 ## Skills
 
@@ -660,7 +653,7 @@ Every Effective API endpoint, grouped by area. `discover` ranks endpoints for a 
 ## Vault
 
 - `POST /vault/folder/count` — Count entries in a Vault folder
-- `POST /vault/folder/list` — List visible entries in a Vault folder
+- `POST /vault/folder/list` — List visible entries in a Vault folder (artifacts, op: browse)
 
 ## Views
 
