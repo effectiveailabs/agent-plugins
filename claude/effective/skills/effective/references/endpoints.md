@@ -483,6 +483,17 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /projects/{projectId}/memories/{slug}` — Read one project memory (projects, op: memory, action: get)
 - `PUT /projects/{projectId}/memories/{slug}` — Save a project memory (projects, op: memory, action: save)
 - `DELETE /projects/{projectId}/memories/{slug}` — Delete a project memory (projects, op: memory, action: delete)
+- `GET /projects/{projectId}/tasks` — List a project’s tasks
+- `POST /projects/{projectId}/tasks` — Create a task in a project
+- `GET /projects/{projectId}/tasks/{taskId}` — Read a project task
+- `PATCH /projects/{projectId}/tasks/{taskId}` — Update a project task
+- `PUT /projects/{projectId}/tasks/{taskId}/assignees/{principal}` — Assign a project task
+- `DELETE /projects/{projectId}/tasks/{taskId}/assignees/{principal}` — Unassign a project task
+- `GET /projects/{projectId}/tasks/{taskId}/comments` — List a task’s comments
+- `POST /projects/{projectId}/tasks/{taskId}/comments` — Comment on a task
+- `POST /projects/{projectId}/tasks/{taskId}/links` — Link two tasks
+- `DELETE /projects/{projectId}/tasks/{taskId}/links/{linkId}` — Remove a task link
+- `GET /tasks` — List tasks across projects
 
 ## Rater rebuilds
 
