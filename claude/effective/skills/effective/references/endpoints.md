@@ -16,6 +16,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - [Companies](#companies)
 - [Connections](#connections)
 - [Email addresses](#email-addresses)
+- [Events](#events)
 - [Extraction packets](#extraction-packets)
 - [Filing objections](#filing-objections)
 - [Filings](#filings)
@@ -195,6 +196,11 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /email/addresses/{addressId}/held-emails` — List an address’s held email
 - `GET /email/addresses/{addressId}/held-emails/{heldEmailId}` — Read a held email
 - `POST /email/addresses/{addressId}/held-emails/{heldEmailId}/resolve` — Resolve a held email
+
+## Events
+
+- `POST /event-subscriptions` — Subscribe to a project’s activity
+- `POST /event-subscriptions/unsubscribe` — Stop a subscription
 
 ## Extraction packets
 
