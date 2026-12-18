@@ -485,6 +485,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `DELETE /projects/{projectId}/memories/{slug}` — Delete a project memory (projects, op: memory, action: delete)
 - `GET /projects/{projectId}/tasks` — List a project’s tasks (projects, op: tasks, action: list)
 - `POST /projects/{projectId}/tasks` — Create a task in a project (projects, op: tasks, action: create)
+- `GET /projects/{projectId}/activity` — List what happened in a project (projects, op: activity)
 - `GET /projects/{projectId}/tasks/{taskId}` — Read a project task
 - `PATCH /projects/{projectId}/tasks/{taskId}` — Update a project task (projects, op: tasks, action: update)
 - `PUT /projects/{projectId}/tasks/{taskId}/assignees/{principal}` — Assign a project task (projects, op: tasks, action: update)
