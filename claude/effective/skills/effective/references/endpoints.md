@@ -670,6 +670,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 
 - `GET /users/me` — Get current user
 - `GET /users` — List organization users
+- `PATCH /users/{id}` — Set or clear a workspace member’s display-name override
 
 ## Vault
 
