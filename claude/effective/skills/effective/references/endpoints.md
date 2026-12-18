@@ -134,7 +134,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 
 ## Assets
 
-- `POST /assets` — Publish an Asset
+- `POST /assets` — Publish an Asset (artifacts, op: publish)
 - `GET /assets` — List Assets (artifacts, op: list)
 - `GET /assets/{assetId}` — Get an Asset
 - `PATCH /assets/{assetId}` — Update an Asset’s details
