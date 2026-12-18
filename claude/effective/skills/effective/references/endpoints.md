@@ -496,7 +496,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `PATCH /projects/{projectId}/tasks/{taskId}` — Update a project task (projects, op: tasks, action: update)
 - `PUT /projects/{projectId}/tasks/{taskId}/assignees/{principal}` — Assign a project task (projects, op: tasks, action: update)
 - `DELETE /projects/{projectId}/tasks/{taskId}/assignees/{principal}` — Unassign a project task
-- `GET /projects/{projectId}/tasks/{taskId}/comments` — List a task’s comments
+- `GET /projects/{projectId}/tasks/{taskId}/comments` — List a task’s comments (projects, op: tasks, action: comments)
 - `POST /projects/{projectId}/tasks/{taskId}/comments` — Comment on a task (projects, op: tasks, action: comment)
 - `POST /projects/{projectId}/tasks/{taskId}/links` — Link two tasks
 - `DELETE /projects/{projectId}/tasks/{taskId}/links/{linkId}` — Remove a task link
