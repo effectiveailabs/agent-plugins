@@ -500,6 +500,8 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `POST /projects/{projectId}/tasks/{taskId}/comments` — Comment on a task (projects, op: tasks, action: comment)
 - `POST /projects/{projectId}/tasks/{taskId}/links` — Link two tasks
 - `DELETE /projects/{projectId}/tasks/{taskId}/links/{linkId}` — Remove a task link
+- `GET /projects/{projectId}/task-statuses` — List a project’s task statuses
+- `PUT /projects/{projectId}/task-statuses` — Replace a project’s task statuses
 - `GET /tasks` — List tasks across projects (projects, op: tasks)
 
 ## Rater rebuilds
