@@ -504,6 +504,10 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `DELETE /projects/{projectId}/tasks/{taskId}/links/{linkId}` — Remove a task link
 - `GET /projects/{projectId}/task-statuses` — List a project’s task statuses
 - `PUT /projects/{projectId}/task-statuses` — Replace a project’s task statuses
+- `GET /projects/{projectId}/agents` — List the agents in a project (projects, op: agents, action: list)
+- `POST /projects/{projectId}/agents` — Register your agent in a project (projects, op: agents, action: register)
+- `PATCH /projects/{projectId}/agents/{agentId}` — Change an agent in a project (projects, op: agents, action: update)
+- `DELETE /projects/{projectId}/agents/{agentId}` — Remove an agent from a project (projects, op: agents, action: remove)
 - `GET /tasks` — List tasks across projects (projects, op: tasks)
 
 ## Rater rebuilds
