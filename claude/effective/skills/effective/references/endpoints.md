@@ -484,6 +484,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `POST /projects` — Create a project (projects, op: create)
 - `GET /projects/{projectId}` — Get a project (projects, op: get)
 - `PATCH /projects/{projectId}` — Change a project (projects, op: update)
+- `GET /projects/{projectId}/tool-calls` — Read a project’s tool call log
 - `POST /projects/{projectId}/archive` — Archive a project (projects, op: archive)
 - `POST /projects/{projectId}/restore` — Restore an archived project (projects, op: restore)
 - `GET /projects/{projectId}/memories` — List a project’s memory (projects, op: memory, action: list)
