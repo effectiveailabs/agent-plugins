@@ -50,6 +50,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - [SERFF Imports](#serff-imports)
 - [SERFF Insurance Types](#serff-insurance-types)
 - [Sessions](#sessions)
+- [Sign-offs](#sign-offs)
 - [Skills](#skills)
 - [Slack](#slack)
 - [Underwriting submissions](#underwriting-submissions)
@@ -603,6 +604,11 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `POST /sessions/{id}/messages/{messageId}/cancel` — Cancel a session message (agent, op: cancel)
 - `POST /sessions/{id}/messages/{messageId}/user-input` — Answer the agent’s questions (agent, op: respond)
 - `GET /sessions/{id}/files` — List files the agent produced (agent, op: files)
+
+## Sign-offs
+
+- `POST /signoffs` — Ask the user to sign off on an action
+- `GET /signoffs/{id}` — Get a sign-off
 
 ## Skills
 
