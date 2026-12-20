@@ -100,7 +100,6 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /apps/deployments` — List an app’s deployments (apps, op: deployments, action: list)
 - `POST /apps/apps/{appId}/live` — Set the live deployment (apps, op: deployments, action: rollback)
 - `GET /apps/deployments/{deploymentId}` — Get a deployment (apps, op: deployments, action: get)
-- `POST /apps/branch-publications` — Merge and publish an app branch
 - `POST /apps/release-uploads` — Upload a release bundle (apps, op: preview, action: prepare or complete)
 - `POST /apps/webhooks` — Create a signed app webhook
 - `GET /apps/webhooks` — List app webhooks
@@ -122,6 +121,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /apps/source` — Download an app’s source
 - `POST /apps/git-access` — Get temporary Git access to an app (apps, op: author, action: source)
 - `POST /apps/source-commits` — Save an app’s source
+- `POST /apps/merges` — Merge a branch into main (apps, op: deployments, action: merge)
 
 ## Artifacts
 
