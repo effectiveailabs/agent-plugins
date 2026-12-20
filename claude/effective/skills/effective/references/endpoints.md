@@ -119,6 +119,8 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /apps/logs` — List app logs (apps, op: logs)
 - `POST /apps/sign-ins` — Sign a browser in to an app (apps, op: preview, action: signIn)
 - `GET /apps/source` — Download an app’s source
+- `GET /apps/apps/{appId}/starter` — Get the latest starter for an app
+- `GET /apps/apps/{appId}/starter/scripts` — Get the latest starter scripts for an app
 - `POST /apps/git-access` — Get temporary Git access to an app (apps, op: author, action: source)
 - `POST /apps/source-commits` — Save an app’s source
 - `POST /apps/merges` — Merge a branch into main (apps, op: deployments, action: merge)
