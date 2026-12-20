@@ -642,6 +642,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 
 - `POST /insurance/underwriting/submissions` — Create an underwriting submission
 - `GET /insurance/underwriting/submissions` — List underwriting submissions
+- `GET /insurance/underwriting/submissions/metrics` — Get what a program’s admin pane measures of several submissions
 - `GET /insurance/underwriting/submissions/{submissionId}` — Get an underwriting submission
 - `POST /insurance/underwriting/submissions/{submissionId}/uploads` — Upload a file to an underwriting submission
 - `POST /insurance/underwriting/submissions/{submissionId}/uploads/complete` — Confirm a file upload to an underwriting submission
