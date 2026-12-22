@@ -451,6 +451,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /procedures/procedures/{procedureId}/versions/{version}` — Get a procedure version (procedures, op: get)
 - `GET /procedures/procedures/{procedureId}/versions/{version}/source` — Read the retained source and tests for one procedure version (procedures, op: get, includeSource: true)
 - `POST /procedures/procedures/{procedureId}/live` — Set a procedure’s live version (procedures, op: author, action: promote)
+- `POST /procedures/ownership/recover` — Recover procedure ownership after a member leaves
 - `GET /procedures/installations` — List the procedures installed in a project (procedures, op: installs, action: list)
 - `PUT /procedures/installations/{procedureId}` — Install a procedure in a project (procedures, op: installs, action: add)
 - `DELETE /procedures/installations/{procedureId}` — Remove a procedure from a project (procedures, op: installs, action: remove)
