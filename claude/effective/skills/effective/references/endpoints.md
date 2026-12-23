@@ -101,6 +101,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `POST /apps/apps/{appId}/live` — Set the live deployment (apps, op: deployments, action: rollback)
 - `GET /apps/deployments/{deploymentId}` — Get a deployment (apps, op: deployments, action: get)
 - `POST /apps/release-uploads` — Upload a release bundle (apps, op: preview, action: prepare or complete)
+- `POST /apps/release-bundles` — Upload a release bundle through the API
 - `POST /apps/webhooks` — Create a signed app webhook
 - `GET /apps/webhooks` — List app webhooks
 - `GET /apps/webhooks/{webhookId}` — Get an app webhook
