@@ -10,6 +10,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - [Apps](#apps)
 - [Artifacts](#artifacts)
 - [Assets](#assets)
+- [Azure DevOps Connections](#azure-devops-connections)
 - [Calendar](#calendar)
 - [Carrier groups](#carrier-groups)
 - [Carriers](#carriers)
@@ -147,6 +148,20 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `PATCH /assets/{assetId}` — Update an Asset’s details
 - `DELETE /assets/{assetId}` — Unpublish an Asset
 - `PUT /assets/{assetId}/content` — Replace an Asset’s content
+
+## Azure DevOps Connections
+
+- `GET /azure-devops/connections` — List Azure DevOps connections
+- `POST /azure-devops/connections` — Connect an Azure DevOps organization and project
+- `GET /azure-devops/connections/{connectionId}` — Get an Azure DevOps connection
+- `PATCH /azure-devops/connections/{connectionId}` — Update an Azure DevOps connection
+- `DELETE /azure-devops/connections/{connectionId}` — Delete an Azure DevOps connection
+- `POST /azure-devops/connections/{connectionId}/check` — Verify an Azure DevOps connection
+- `GET /azure-devops/connections/{connectionId}/repositories` — List repositories in a connected Azure DevOps project
+- `GET /azure-devops/connections/{connectionId}/repositories/{repositoryId}` — Get an Azure DevOps repository
+- `GET /azure-devops/connections/{connectionId}/repositories/{repositoryId}/tree` — List files and directories in an Azure DevOps repository
+- `GET /azure-devops/connections/{connectionId}/repositories/{repositoryId}/file` — Read a file from an Azure DevOps repository
+- `POST /azure-devops/connections/{connectionId}/repositories/{repositoryId}/pull-requests` — Open a Pull Request on an Azure DevOps repository
 
 ## Calendar
 
