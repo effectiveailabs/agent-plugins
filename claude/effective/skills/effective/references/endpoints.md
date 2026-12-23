@@ -118,6 +118,9 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `DELETE /apps/secrets/{name}` — Delete an app secret
 - `GET /apps/logs` — List app logs (apps, op: logs)
 - `POST /apps/sign-ins` — Sign a browser in to an app (apps, op: preview, action: signIn)
+- `GET /apps/comments` — List an app’s comments
+- `POST /apps/comments` — Comment on an app
+- `PATCH /apps/comment-threads/{threadId}` — Resolve or reopen a comment thread on an app
 - `GET /apps/source` — Download an app’s source
 - `GET /apps/apps/{appId}/starter` — Get the latest starter for an app
 - `GET /apps/apps/{appId}/starter/scripts` — Get the latest starter scripts for an app
