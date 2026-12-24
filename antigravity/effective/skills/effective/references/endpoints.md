@@ -96,8 +96,8 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `DELETE /apps/apps/{appId}/background-runner` — Turn off an app’s background procedure runs
 - `GET /apps/apps/{appId}/email-recipients` — Get an app’s email recipient grant
 - `PUT /apps/apps/{appId}/email-recipients` — Replace an app’s email recipient grant
-- `GET /apps/tools` — List a published app’s tools (apps, op: get)
-- `POST /apps/tool-calls` — Call a published app tool (apps, op: call)
+- `GET /apps/tools` — List an app’s tools (apps, op: get)
+- `POST /apps/tool-calls` — Call an app tool (apps, op: call)
 - `GET /apps/previews/{previewKey}` — Identify the source serving a hosted branch preview
 - `POST /apps/deployments` — Deploy an app (apps, op: preview, action: deploy; or op: deployments, action: publish)
 - `GET /apps/deployments` — List an app’s deployments (apps, op: deployments, action: list)
