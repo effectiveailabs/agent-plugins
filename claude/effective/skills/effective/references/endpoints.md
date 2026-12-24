@@ -134,6 +134,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 
 ## Artifacts
 
+- `GET /artifacts/search` — Search the text of a project’s files (artifacts, op: search)
 - `GET /artifacts/{artifactId}` — Get artifact metadata and content links (artifacts, op: info)
 - `GET /artifacts/{artifactId}/text` — Read a bounded chunk of extracted artifact text (artifacts, op: read; or filings, op: document_text)
 - `GET /artifacts/{artifactId}/download` — Download one immutable artifact version (artifacts, op: download)
