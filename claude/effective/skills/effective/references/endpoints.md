@@ -19,6 +19,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - [Email addresses](#email-addresses)
 - [Events](#events)
 - [Extraction packets](#extraction-packets)
+- [Filing desk](#filing-desk)
 - [Filing objections](#filing-objections)
 - [Filings](#filings)
 - [Florida Market Share](#florida-market-share)
@@ -237,6 +238,26 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `POST /extraction/packets/{packetId}/reads` — Start a read of an extraction packet
 - `GET /extraction/packets/{packetId}/reads` — List the reads of an extraction packet
 - `GET /extraction/packets/{packetId}/reads/{readId}` — Get a read of an extraction packet
+
+## Filing desk
+
+- `GET /insurance/filing-desk/projects` — List filing projects
+- `POST /insurance/filing-desk/projects` — Create a filing project
+- `GET /insurance/filing-desk/projects/{id}` — Get a filing project
+- `POST /insurance/filing-desk/projects/{id}/uploads` — Start uploading files for filings (filing_prep, op: upload_files)
+- `POST /insurance/filing-desk/projects/{id}/uploads/{uploadId}/complete` — Complete a file upload (filing_prep, op: upload_files)
+- `POST /insurance/filing-desk/projects/{id}/filings` — Create draft filings (filing_prep, op: create_filing)
+- `GET /insurance/filing-desk/filings` — List your team’s filings in preparation (filing_prep, op: filings)
+- `GET /insurance/filing-desk/filings/{id}` — Get a filing in preparation (filing_prep, op: filings)
+- `GET /insurance/filing-desk/filings/{id}/items` — List a filing’s items and files (filing_prep, op: files)
+- `GET /insurance/filing-desk/jobs/{id}` — Get a finding fix job
+- `GET /insurance/filing-desk/projects/{id}/filing-suggestions` — List suggested filings (filing_prep, op: create_filing)
+- `POST /insurance/filing-desk/filings/{id}/pre-reviews` — Start a filing pre-review (filing_prep, op: start_review)
+- `GET /insurance/filing-desk/filings/{id}/pre-reviews` — List a filing’s pre-reviews (filing_prep, op: reviews)
+- `GET /insurance/filing-desk/pre-reviews/{id}` — Get a filing pre-review (filing_prep, op: reviews)
+- `GET /insurance/filing-desk/pre-reviews/{id}/findings` — List pre-review findings (filing_prep, op: findings)
+- `PATCH /insurance/filing-desk/findings/{id}` — Resolve a pre-review finding (filing_prep, op: update_finding)
+- `POST /insurance/filing-desk/findings/{id}/apply` — Apply a finding’s suggested fix (filing_prep, op: update_finding)
 
 ## Filing objections
 
