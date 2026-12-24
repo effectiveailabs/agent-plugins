@@ -239,7 +239,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 
 ## Filing objections
 
-- `GET /insurance/filing-objections` — Find extracted objection letters (filings, op: objections)
+- `GET /insurance/filing-objections` — Find extracted objection letters and browse by indexed company response date (filings, op: objections)
 - `GET /insurance/filing-objections/{objectionId}` — Read an extracted objection letter (filings, op: objections)
 
 ## Filings
