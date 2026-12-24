@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "effective": {
+      "url": "https://mcp.effectiveai.app/api/mcp/v2"
+    }
+  }
+}

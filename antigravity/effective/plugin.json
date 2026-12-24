@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "effective",
+  "displayName": "Effective",
+  "version": "0.1.0",
+  "description": "Compare insurance products, filings, coverage wording and rate changes; review actuarial evidence and prepare working filings with Effective.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Effective AI, Inc.",
+    "url": "https://effectiveailabs.com"
+  },
+  "homepage": "https://effectiveailabs.com",
+  "repository": "https://github.com/effectiveailabs/agent-plugins",
+  "license": "MIT",
+  "keywords": ["insurance", "rate-filings", "actuarial", "coverage-comparison", "regulatory-research"],
+  "suggestedPrompts": [
+    "Which carriers raised Texas homeowners rates this year?",
+    "Compare the wind and hail deductibles in the latest BOP filings for two carriers in Florida."
+  ]
+}
