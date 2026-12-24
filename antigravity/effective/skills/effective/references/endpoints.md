@@ -142,6 +142,8 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `POST /artifacts/uploads/complete` — Save an uploaded document (artifacts, op: complete)
 - `POST /artifacts` — Create a text artifact in the Vault (artifacts, op: create)
 - `PUT /artifacts/{artifactId}/content` — Replace an artifact’s text (artifacts, op: update)
+- `GET /artifacts/{artifactId}/versions` — List an artifact’s versions (artifacts, op: versions)
+- `POST /artifacts/{artifactId}/versions/{versionId}/restore` — Restore an earlier version of an artifact (artifacts, op: restore)
 
 ## Assets
 
