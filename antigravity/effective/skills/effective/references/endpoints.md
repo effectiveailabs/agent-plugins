@@ -292,6 +292,9 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 ## GitHub Connections
 
 - `GET /github/repositories` — Discover visible GitHub repositories and connection status
+- `GET /github/repositories/{owner}/{repo}/tree` — List files and directories in a GitHub repository
+- `GET /github/repositories/{owner}/{repo}/file` — Read a text file from a GitHub repository
+- `POST /github/repositories/{owner}/{repo}/pull-requests` — Commit file changes on a new branch and open a GitHub Pull Request
 
 ## Groups
 
