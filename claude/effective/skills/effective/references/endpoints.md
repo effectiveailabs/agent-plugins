@@ -23,6 +23,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - [Filings](#filings)
 - [Florida Market Share](#florida-market-share)
 - [Form comparisons](#form-comparisons)
+- [GitHub Connections](#github-connections)
 - [Groups](#groups)
 - [Insurance Types](#insurance-types)
 - [Jurisdictions](#jurisdictions)
@@ -266,6 +267,10 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /insurance/form-comparisons` — List form comparisons
 - `GET /insurance/form-comparisons/{id}` — Get a form comparison
 - `DELETE /insurance/form-comparisons/{id}` — Delete a form comparison
+
+## GitHub Connections
+
+- `GET /github/repositories` — Discover visible GitHub repositories and connection status
 
 ## Groups
 
