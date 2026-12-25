@@ -144,6 +144,9 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `PUT /artifacts/{artifactId}/content` — Replace an artifact’s text (artifacts, op: update)
 - `GET /artifacts/{artifactId}/versions` — List an artifact’s versions (artifacts, op: versions)
 - `POST /artifacts/{artifactId}/versions/{versionId}/restore` — Restore an earlier version of an artifact (artifacts, op: restore)
+- `GET /artifacts/{artifactId}/comments` — List the comments on a file (artifacts, op: comments)
+- `POST /artifacts/{artifactId}/comments` — Comment on a file (artifacts, op: comment)
+- `PATCH /artifacts/{artifactId}/comment-threads/{threadId}` — Resolve or reopen a comment thread on a file (artifacts, op: resolve)
 
 ## Assets
 
