@@ -47,6 +47,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - [Product types](#product-types)
 - [Products](#products)
 - [Projects](#projects)
+- [Public links](#public-links)
 - [Rater rebuilds](#rater-rebuilds)
 - [Records](#records)
 - [Regulatory documents](#regulatory-documents)
@@ -569,6 +570,14 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `PATCH /projects/{projectId}/agents/{agentId}` — Change an agent in a project (projects, op: agents, action: update)
 - `DELETE /projects/{projectId}/agents/{agentId}` — Remove an agent from a project (projects, op: agents, action: remove)
 - `GET /tasks` — List tasks across projects (projects, op: tasks)
+
+## Public links
+
+- `GET /artifacts/{artifactId}/public-links` — List a file’s public links (artifacts, op: public_links)
+- `GET /public-links/{id}` — Get a public link
+- `DELETE /public-links/{id}` — Revoke a public link
+- `POST /public-link-requests` — Ask for a public link to a file (artifacts, op: share_publicly)
+- `GET /public-link-requests/{id}` — Get a request for a public link
 
 ## Rater rebuilds
 
