@@ -170,6 +170,8 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /azure-devops/repositories/{selectionId}/{repositoryId}/tree` — List files and directories in an Azure DevOps repository
 - `GET /azure-devops/repositories/{selectionId}/{repositoryId}/file` — Read a file from an Azure DevOps repository
 - `POST /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests` — Open a Pull Request on an Azure DevOps repository
+- `GET /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests/{pullRequestId}` — Inspect an Azure DevOps pull request and its merge status
+- `POST /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests/{pullRequestId}/complete` — Merge an Azure DevOps pull request
 
 ## Calendar
 
