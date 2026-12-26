@@ -17,6 +17,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - [Companies](#companies)
 - [Connections](#connections)
 - [Email addresses](#email-addresses)
+- [Environments](#environments)
 - [Events](#events)
 - [Extraction packets](#extraction-packets)
 - [Filing desk](#filing-desk)
@@ -228,6 +229,10 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /email/addresses/{addressId}/held-emails` — List an address’s held email
 - `GET /email/addresses/{addressId}/held-emails/{heldEmailId}` — Read a held email
 - `POST /email/addresses/{addressId}/held-emails/{heldEmailId}/resolve` — Resolve a held email
+
+## Environments
+
+- `GET /environments` — List your connected computers
 
 ## Events
 
