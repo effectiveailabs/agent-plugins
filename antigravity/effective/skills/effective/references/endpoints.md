@@ -229,6 +229,12 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /email/addresses/{addressId}/held-emails` — List an address’s held email
 - `GET /email/addresses/{addressId}/held-emails/{heldEmailId}` — Read a held email
 - `POST /email/addresses/{addressId}/held-emails/{heldEmailId}/resolve` — Resolve a held email
+- `GET /email/mailboxes` — List readable mailboxes
+- `GET /email/mailboxes/{mailboxId}` — Get a readable mailbox
+- `GET /email/messages` — List email messages
+- `GET /email/messages/{messageId}` — Read an email message
+- `GET /email/threads/{threadId}` — Read an email thread
+- `GET /email/messages/{messageId}/attachments/{attachmentId}` — Download an email attachment
 
 ## Environments
 
