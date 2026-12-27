@@ -173,7 +173,10 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /azure-devops/repositories/{selectionId}/{repositoryId}/tree` — List files and directories in an Azure DevOps repository
 - `GET /azure-devops/repositories/{selectionId}/{repositoryId}/file` — Read a file from an Azure DevOps repository
 - `POST /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests` — Open a Pull Request on an Azure DevOps repository
+- `GET /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests` — List pull requests in an Azure DevOps repository
 - `GET /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests/{pullRequestId}` — Inspect an Azure DevOps pull request and its merge status
+- `GET /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests/{pullRequestId}/files` — List changed files and patches in an Azure DevOps pull request
+- `POST /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests/{pullRequestId}/comments` — Add a conversation comment on an Azure DevOps pull request
 - `POST /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests/{pullRequestId}/complete` — Merge an Azure DevOps pull request
 
 ## Calendar
@@ -322,7 +325,12 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /github/repositories` — Discover visible GitHub repositories and connection status
 - `GET /github/repositories/{owner}/{repo}/tree` — List files and directories in a GitHub repository
 - `GET /github/repositories/{owner}/{repo}/file` — Read a text file from a GitHub repository
+- `GET /github/repositories/{owner}/{repo}/archive` — Download a GitHub repository archive at a ref as tar.gz
+- `GET /github/repositories/{owner}/{repo}/pull-requests` — List pull requests in a GitHub repository
 - `POST /github/repositories/{owner}/{repo}/pull-requests` — Commit file changes on a new branch and open a GitHub Pull Request
+- `GET /github/repositories/{owner}/{repo}/pull-requests/{pullNumber}` — Get a GitHub pull request
+- `GET /github/repositories/{owner}/{repo}/pull-requests/{pullNumber}/files` — List changed files and patches in a GitHub pull request
+- `POST /github/repositories/{owner}/{repo}/pull-requests/{pullNumber}/comments` — Add a conversation comment on a GitHub pull request
 
 ## Groups
 
