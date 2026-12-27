@@ -40,6 +40,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - [Objections](#objections)
 - [OSHA](#osha)
 - [Phone](#phone)
+- [Phone calls](#phone-calls)
 - [Policy Desk](#policy-desk)
 - [Procedure runs](#procedure-runs)
 - [Procedure tasks](#procedure-tasks)
@@ -491,6 +492,31 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /phone/lines/{lineId}` — Get a phone line
 - `POST /phone/lines/{lineId}/previews` — Preview a text or call
 - `GET /phone/line-configuration` — Inspect the workspace phone configuration
+- `GET /phone/conversations` — List text conversations for a phone line
+- `GET /phone/conversations/{conversationId}` — Read a text conversation
+- `GET /phone/conversations/{conversationId}/messages` — List messages in a text conversation
+- `GET /phone/messages/{messageId}` — Read a text message
+- `GET /phone/messages/{messageId}/attachments/{attachmentId}` — Inspect a verified text attachment
+- `GET /phone/messages/{messageId}/attachments/{attachmentId}/content` — Download verified text attachment bytes
+- `POST /phone/text-drafts` — Create an outbound SMS or MMS draft
+- `GET /phone/text-drafts/{draftId}` — Read a text draft
+- `PATCH /phone/text-drafts/{draftId}` — Update a text draft
+- `POST /phone/text-drafts/{draftId}/reviews` — Request signed-in review for a text draft
+- `POST /phone/text-drafts/{draftId}/send` — Dispatch an approved text draft
+- `GET /phone/text-sends/{sendId}` — Read a text send receipt
+
+## Phone calls
+
+- `POST /phone/call-requests` — Prepare an immutable outbound call request
+- `GET /phone/call-requests/{requestId}` — Read a prepared outbound call request
+- `POST /phone/call-requests/{requestId}/reviews` — Request signed-in approval for a call request
+- `POST /phone/call-requests/{requestId}/dial` — Dial an approved outbound call request
+- `GET /phone/calls` — List phone calls for a line
+- `GET /phone/calls/{callId}` — Inspect a phone call
+- `POST /phone/calls/{callId}/transfers` — Initiate a warm transfer for a connected call
+- `POST /phone/calls/{callId}/end` — End an active phone call
+- `GET /phone/calls/{callId}/artifacts` — List evidence artifacts for a phone call
+- `GET /phone/calls/{callId}/artifacts/{artifactId}` — Inspect one call evidence artifact
 
 ## Policy Desk
 
