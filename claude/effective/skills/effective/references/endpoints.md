@@ -39,6 +39,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - [NAIC statutory data](#naic-statutory-data)
 - [Objections](#objections)
 - [OSHA](#osha)
+- [Phone](#phone)
 - [Policy Desk](#policy-desk)
 - [Procedure runs](#procedure-runs)
 - [Procedure tasks](#procedure-tasks)
@@ -483,6 +484,13 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /insurance/osha/accidents/{summaryNr}/injuries` — List an accident’s injured workers
 - `GET /insurance/osha/search` — Search OSHA narratives
 - `GET /insurance/osha/incidence-rates` — Get OSHA incidence rates for an industry
+
+## Phone
+
+- `GET /phone/lines` — List accessible phone lines
+- `GET /phone/lines/{lineId}` — Get a phone line
+- `POST /phone/lines/{lineId}/previews` — Preview a text or call
+- `GET /phone/line-configuration` — Inspect the workspace phone configuration
 
 ## Policy Desk
 
