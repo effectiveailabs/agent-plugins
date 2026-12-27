@@ -175,7 +175,12 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /azure-devops/repositories/{selectionId}/{repositoryId}/file` — Read a file from an Azure DevOps repository
 - `POST /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests` — Open a Pull Request on an Azure DevOps repository
 - `GET /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests` — List pull requests in an Azure DevOps repository
+- `PATCH /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests/{pullRequestId}` — Edit an Azure DevOps pull request
 - `GET /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests/{pullRequestId}` — Inspect an Azure DevOps pull request and its merge status
+- `GET /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests/{pullRequestId}/threads` — Read Azure DevOps pull request review threads
+- `POST /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests/{pullRequestId}/threads/{threadId}/comments` — Reply to an Azure DevOps pull request thread
+- `PATCH /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests/{pullRequestId}/threads/{threadId}` — Resolve or reopen an Azure DevOps pull request thread
+- `GET /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests/{pullRequestId}/checks` — Check what blocks an Azure DevOps pull request from merging
 - `GET /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests/{pullRequestId}/files` — List changed files and patches in an Azure DevOps pull request
 - `POST /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests/{pullRequestId}/comments` — Add a conversation comment on an Azure DevOps pull request
 - `POST /azure-devops/repositories/{selectionId}/{repositoryId}/pull-requests/{pullRequestId}/complete` — Merge an Azure DevOps pull request
