@@ -101,6 +101,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /apps/apps/{appId}/email-recipients` — Get an app’s email recipient grant
 - `PUT /apps/apps/{appId}/email-recipients` — Replace an app’s email recipient grant
 - `GET /apps/tools` — List an app’s tools (apps, op: get)
+- `GET /apps/preview-skills` — Get the skills of an app preview
 - `POST /apps/tool-calls` — Call an app tool (apps, op: call)
 - `GET /apps/previews/{previewKey}` — Identify the source serving a hosted branch preview
 - `POST /apps/deployments` — Deploy an app (apps, op: preview, action: deploy; or op: deployments, action: publish)
