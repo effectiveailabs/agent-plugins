@@ -147,6 +147,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /artifacts/{artifactId}/download` — Download one immutable artifact version (artifacts, op: download)
 - `POST /artifacts/uploads` — Upload a document to the Vault (artifacts, op: upload)
 - `POST /artifacts/uploads/complete` — Save an uploaded document (artifacts, op: complete)
+- `POST /artifacts/imports` — Save a file attached in ChatGPT
 - `POST /artifacts` — Create a text artifact in the Vault (artifacts, op: create)
 - `PUT /artifacts/{artifactId}/content` — Replace an artifact’s text (artifacts, op: update)
 - `PATCH /artifacts/{artifactId}/content` — Edit parts of an artifact’s text (artifacts, op: edit)
