@@ -532,6 +532,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `POST /phone/calls/{callId}/end` — End an active phone call
 - `GET /phone/calls/{callId}/artifacts` — List evidence artifacts for a phone call
 - `GET /phone/calls/{callId}/artifacts/{artifactId}` — Inspect one call evidence artifact
+- `GET /phone/calls/{callId}/artifacts/{artifactId}/text` — Read an inline call transcript or AI summary
 
 ## Policy Desk
 
