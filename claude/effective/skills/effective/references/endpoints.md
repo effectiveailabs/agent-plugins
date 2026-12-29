@@ -243,7 +243,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `POST /email/addresses/{addressId}/held-emails/{heldEmailId}/resolve` — Resolve a held email
 - `GET /email/mailboxes` — List readable mailboxes
 - `GET /email/mailboxes/{mailboxId}` — Get a readable mailbox
-- `GET /email/mailboxes/{mailboxId}/reply-policy` — Check reviewed reply availability and limits
+- `GET /email/mailboxes/{mailboxId}/reply-policy` — Check reply availability and limits
 - `GET /email/messages` — List email messages
 - `GET /email/messages/{messageId}` — Read an email message
 - `GET /email/threads/{threadId}` — Read an email thread
@@ -252,7 +252,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /email/drafts/{draftId}` — Read a reply draft
 - `PATCH /email/drafts/{draftId}` — Replace a draft’s text and files
 - `POST /email/drafts/{draftId}/reviews` — Request approval of an exact reply
-- `POST /email/drafts/{draftId}/send` — Send an approved reply
+- `POST /email/drafts/{draftId}/send` — Send a reply
 - `GET /email/sends/{sendId}` — Read a reply receipt
 
 ## Environments
@@ -526,7 +526,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `POST /phone/call-requests` — Prepare an immutable outbound call request
 - `GET /phone/call-requests/{requestId}` — Read a prepared outbound call request
 - `POST /phone/call-requests/{requestId}/reviews` — Request signed-in approval for a call request
-- `POST /phone/call-requests/{requestId}/dial` — Dial an approved outbound call request
+- `POST /phone/call-requests/{requestId}/dial` — Dial an outbound call request
 - `GET /phone/calls` — List phone calls for a line
 - `GET /phone/calls/{callId}` — Inspect a phone call
 - `POST /phone/calls/{callId}/transfers` — Initiate a warm transfer for a connected call
