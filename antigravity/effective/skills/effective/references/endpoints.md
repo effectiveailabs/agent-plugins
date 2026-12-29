@@ -773,6 +773,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 
 - `GET /slack/me/conversations` — List my Slack conversations
 - `GET /slack/me/conversations/{conversationId}/messages` — Read messages in one of my Slack conversations
+- `GET /slack/me/conversations/{conversationId}/messages/{ts}/replies` — Read a thread in one of my Slack conversations
 - `GET /slack/channels` — List accessible Slack channels
 - `GET /slack/channels/{channelId}/messages` — List messages in a Slack channel
 - `POST /slack/channels/{channelId}/messages` — Post a message to a Slack channel
