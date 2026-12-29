@@ -503,7 +503,8 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 
 ## Phone
 
-- `GET /phone/lines` — List accessible phone lines
+- `GET /phone/lines` — Find the first accessible phone line
+- `GET /phone/accessible-lines` — List all accessible phone lines
 - `GET /phone/lines/{lineId}` — Get a phone line
 - `POST /phone/lines/{lineId}/previews` — Preview a text or call
 - `GET /phone/line-configuration` — Inspect the workspace phone configuration
