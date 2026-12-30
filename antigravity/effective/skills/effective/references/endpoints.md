@@ -859,6 +859,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `DELETE /customization/views/{view}` — Delete an unpublished view
 - `POST /customization/views/{view}/versions` — Upload a version
 - `GET /customization/views/{view}/versions` — List a view's versions
+- `GET /customization/views/{view}/publications` — List a view's history
 - `GET /customization/views/{view}/versions/{version}` — Read a version
 - `POST /customization/views/{view}/publication-requests` — Ask for publication
 - `PUT /customization/views/{view}/publication` — Publish a version
