@@ -39,6 +39,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - [NAIC statutory data](#naic-statutory-data)
 - [Objections](#objections)
 - [OSHA](#osha)
+- [People](#people)
 - [Phone](#phone)
 - [Phone calls](#phone-calls)
 - [Policy Desk](#policy-desk)
@@ -500,6 +501,15 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /insurance/osha/accidents/{summaryNr}/injuries` — List an accident’s injured workers
 - `GET /insurance/osha/search` — Search OSHA narratives
 - `GET /insurance/osha/incidence-rates` — Get OSHA incidence rates for an industry
+
+## People
+
+- `GET /people` — List the people on the org chart
+- `POST /people` — Add a person to the org chart
+- `POST /people/changes` — Make many changes to the org chart
+- `GET /people/{id}` — Get one person on the org chart
+- `PATCH /people/{id}` — Change a person on the org chart
+- `DELETE /people/{id}` — Remove a person from the org chart
 
 ## Phone
 
