@@ -366,6 +366,13 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 ## Groups
 
 - `GET /groups` — List groups for sharing
+- `POST /groups` — Create a group
+- `GET /groups/{groupId}` — Get a group
+- `PATCH /groups/{groupId}` — Change who can find a group
+- `DELETE /groups/{groupId}` — Delete a group
+- `GET /groups/{groupId}/members` — List the people in a group
+- `PUT /groups/{groupId}/members/{userId}` — Add a person to a group
+- `DELETE /groups/{groupId}/members/{userId}` — Remove a person from a group
 
 ## Insurance Types
 
@@ -855,6 +862,14 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 ## Users
 
 - `GET /users/me` — Get current user
+- `POST /users/invitations` — Invite a person to the workspace
+- `GET /users/invitations` — List pending invitations
+- `POST /users/invitations/{userId}/resend` — Send an invitation email again
+- `DELETE /users/invitations/{userId}` — Revoke a pending invitation
+- `GET /users/members` — List workspace members with their roles
+- `GET /users/members/{userId}` — Get a workspace member with their role
+- `PATCH /users/members/{userId}` — Change a member’s role
+- `DELETE /users/members/{userId}` — Remove a member from the workspace
 - `GET /users` — List organization users
 - `PATCH /users/{id}` — Set or clear a workspace member’s display-name override
 
