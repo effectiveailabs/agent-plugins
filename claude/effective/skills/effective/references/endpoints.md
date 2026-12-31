@@ -288,7 +288,11 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `POST /insurance/filing-desk/projects/{id}/filings` — Create draft filings (filing_prep, op: create_filing)
 - `GET /insurance/filing-desk/filings` — List your team’s filings in preparation (filing_prep, op: filings)
 - `GET /insurance/filing-desk/filings/{id}` — Get a filing in preparation (filing_prep, op: filings)
+- `PATCH /insurance/filing-desk/filings/{id}` — Update a filing in preparation
 - `GET /insurance/filing-desk/filings/{id}/items` — List a filing’s items and files (filing_prep, op: files)
+- `POST /insurance/filing-desk/filings/{id}/items` — Add an item to a filing
+- `PATCH /insurance/filing-desk/items/{id}` — Update a filing’s item
+- `POST /insurance/filing-desk/items/{id}/files` — Attach a file to a filing’s item
 - `GET /insurance/filing-desk/filings/{id}/serff-differences` — Compare a filing with its SERFF draft
 - `GET /insurance/filing-desk/jobs/{id}` — Get a filing job
 - `POST /insurance/filing-desk/serff/jobs` — Import, refresh or stage filings in SERFF
@@ -307,6 +311,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /insurance/filing-desk/letters/{id}` — Get a letter
 - `PATCH /insurance/filing-desk/letters/{id}` — Edit a letter
 - `PATCH /insurance/filing-desk/letter-items/{id}` — Write a reply to an objection
+- `POST /insurance/filing-desk/letters/{id}/files` — Attach a file to a letter
 - `POST /insurance/filing-desk/filings/{id}/amendment-changes` — Propose a change in an amendment
 - `POST /insurance/filing-desk/filings/{id}/field-updates` — Propose field changes to a submitted filing
 - `GET /insurance/filing-desk/filings/{id}/amendment-rows` — List what an amendment can change
