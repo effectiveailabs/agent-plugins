@@ -289,14 +289,29 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /insurance/filing-desk/filings` — List your team’s filings in preparation (filing_prep, op: filings)
 - `GET /insurance/filing-desk/filings/{id}` — Get a filing in preparation (filing_prep, op: filings)
 - `GET /insurance/filing-desk/filings/{id}/items` — List a filing’s items and files (filing_prep, op: files)
-- `GET /insurance/filing-desk/jobs/{id}` — Get a finding fix job
+- `GET /insurance/filing-desk/filings/{id}/serff-differences` — Compare a filing with its SERFF draft
+- `GET /insurance/filing-desk/jobs/{id}` — Get a filing job
+- `POST /insurance/filing-desk/serff/jobs` — Import, refresh or stage filings in SERFF
 - `GET /insurance/filing-desk/projects/{id}/filing-suggestions` — List suggested filings (filing_prep, op: create_filing)
+- `GET /insurance/filing-desk/filings/{id}/serff-details` — Get a filing’s SERFF fields
+- `PATCH /insurance/filing-desk/filings/{id}/serff-details` — Update a filing’s SERFF fields
 - `POST /insurance/filing-desk/filings/{id}/pre-reviews` — Start a filing pre-review (filing_prep, op: start_review)
 - `GET /insurance/filing-desk/filings/{id}/pre-reviews` — List a filing’s pre-reviews (filing_prep, op: reviews)
 - `GET /insurance/filing-desk/pre-reviews/{id}` — Get a filing pre-review (filing_prep, op: reviews)
 - `GET /insurance/filing-desk/pre-reviews/{id}/findings` — List pre-review findings (filing_prep, op: findings)
 - `PATCH /insurance/filing-desk/findings/{id}` — Resolve a pre-review finding (filing_prep, op: update_finding)
 - `POST /insurance/filing-desk/findings/{id}/apply` — Apply a finding’s suggested fix (filing_prep, op: update_finding)
+- `GET /insurance/filing-desk/serff/connections` — List your SERFF connections
+- `GET /insurance/filing-desk/filings/{id}/letters` — List a filing’s letters
+- `POST /insurance/filing-desk/filings/{id}/letters` — Start a note, an update or an amendment
+- `GET /insurance/filing-desk/letters/{id}` — Get a letter
+- `PATCH /insurance/filing-desk/letters/{id}` — Edit a letter
+- `PATCH /insurance/filing-desk/letter-items/{id}` — Write a reply to an objection
+- `POST /insurance/filing-desk/filings/{id}/amendment-changes` — Propose a change in an amendment
+- `POST /insurance/filing-desk/filings/{id}/field-updates` — Propose field changes to a submitted filing
+- `GET /insurance/filing-desk/filings/{id}/amendment-rows` — List what an amendment can change
+- `GET /insurance/filing-desk/letters/{id}/review` — Review an amendment before staging it
+- `POST /insurance/filing-desk/letters/{id}/stage` — Stage a letter in SERFF
 
 ## Filing objections
 
