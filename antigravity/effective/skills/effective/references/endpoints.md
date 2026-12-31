@@ -297,7 +297,8 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /insurance/filing-desk/filings/{id}/serff-differences` — Compare a filing with its SERFF draft
 - `GET /insurance/filing-desk/jobs/{id}` — Get a filing job
 - `POST /insurance/filing-desk/serff/jobs` — Import, refresh or stage filings in SERFF
-- `GET /insurance/filing-desk/projects/{id}/filing-suggestions` — List suggested filings (filing_prep, op: create_filing)
+- `GET /insurance/filing-desk/projects/{id}/filing-plan` — Plan the filings a project’s files need (filing_prep, op: create_filing)
+- `GET /insurance/filing-desk/projects/{id}/filing-suggestions` — List suggested filings
 - `GET /insurance/filing-desk/filings/{id}/serff-details` — Get a filing’s SERFF fields
 - `PATCH /insurance/filing-desk/filings/{id}/serff-details` — Update a filing’s SERFF fields
 - `POST /insurance/filing-desk/filings/{id}/pre-reviews` — Start a filing pre-review (filing_prep, op: start_review)
