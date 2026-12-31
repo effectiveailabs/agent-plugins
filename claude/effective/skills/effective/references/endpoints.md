@@ -318,6 +318,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /insurance/filing-desk/filings/{id}/amendment-rows` — List what an amendment can change
 - `GET /insurance/filing-desk/letters/{id}/review` — Review an amendment before staging it
 - `POST /insurance/filing-desk/letters/{id}/stage` — Stage a letter in SERFF
+- `GET /insurance/filing-desk/serff/unmatched` — List SERFF filings not in Filing Desk
 
 ## Filing objections
 
