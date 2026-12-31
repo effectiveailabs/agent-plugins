@@ -285,6 +285,7 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /insurance/filing-desk/projects/{id}` — Get a filing project
 - `POST /insurance/filing-desk/projects/{id}/uploads` — Start uploading files for filings (filing_prep, op: upload_files)
 - `POST /insurance/filing-desk/projects/{id}/uploads/{uploadId}/complete` — Complete a file upload (filing_prep, op: upload_files)
+- `GET /insurance/filing-desk/projects/{id}/files` — List a filing project’s files
 - `POST /insurance/filing-desk/projects/{id}/filings` — Create draft filings (filing_prep, op: create_filing)
 - `GET /insurance/filing-desk/filings` — List your team’s filings in preparation (filing_prep, op: filings)
 - `GET /insurance/filing-desk/filings/{id}` — Get a filing in preparation (filing_prep, op: filings)
