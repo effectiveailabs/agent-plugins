@@ -134,6 +134,8 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `GET /apps/source` — Download an app’s source
 - `GET /apps/apps/{appId}/starter` — Get the latest starter for an app
 - `GET /apps/apps/{appId}/starter/scripts` — Get the latest starter scripts for an app
+- `GET /apps/apps/{appId}/draft-data` — Get your saved draft data
+- `POST /apps/apps/{appId}/draft-data` — Save your draft data
 - `POST /apps/git-access` — Get temporary Git access to an app (apps, op: author, action: source)
 - `POST /apps/source-commits` — Save an app’s source
 - `POST /apps/merges` — Merge a branch into main (apps, op: deployments, action: merge)
