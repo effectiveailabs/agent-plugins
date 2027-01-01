@@ -139,6 +139,9 @@ Every current Effective API endpoint, grouped by area. `discover` ranks endpoint
 - `POST /apps/git-access` — Get temporary Git access to an app (apps, op: author, action: source)
 - `POST /apps/source-commits` — Save an app’s source
 - `POST /apps/merges` — Merge a branch into main (apps, op: deployments, action: merge)
+- `POST /apps/live-previews` — Start or update an app’s live preview (apps, op: preview, action: startLive)
+- `GET /apps/live-previews` — Get an app’s live preview (apps, op: preview, action: liveStatus)
+- `DELETE /apps/live-previews` — Stop an app’s live preview (apps, op: preview, action: stopLive)
 
 ## Artifacts
 
